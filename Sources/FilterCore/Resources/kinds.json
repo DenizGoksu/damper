@@ -1,0 +1,13 @@
+{
+  "_aciklama": "Spam olmayan mesajları iOS'un İşlemler / Promosyonlar klasörlerine ayırmak için. Önce 'guvenlik' (kod, giriş uyarısı) bakılır: bunlar asla Promosyonlar'a gitmez. Sonra 'promosyon', sonra 'islem' türleri sırayla. '=' ile başlayan kelime tam kelime, diğerleri kelimenin başı olarak aranır. Marka adı eklenmez.",
+  "guvenlik": ["doğrulama kodu", "onay kodu", "giriş kodu", "güvenlik kodu", "tek kullanımlık", "tek seferlik", "şifreniz ile giriş", "cihazdan giriş", "siz değilseniz", "kimseyle paylaşmayınız"],
+  "promosyon": ["indirim", "kampanya", "fırsat", "kupon", "kazan", "hediye", "çarkı", "salla", "son gün", "kaçırma", "=ret", "varan", "başvurun", "özel", "puan kazan", "ücretsiz kargo", "=sepetindeki", "sepetinizdeki"],
+  "islem": [
+    {"tur": "health", "kelimeler": ["=mhrs", "hastane", "e-nabız", "eczane", "tahlil", "aşı randevu"]},
+    {"tur": "publicServices", "kelimeler": ["e-devlet", "=sgk", "vergi", "belediye", "nüfus müdürlüğü", "emekli maaş", "noter"]},
+    {"tur": "carrier", "kelimeler": ["hattınız", "hattınıza", "tarife", "internet paket", "kalan internet", "=gb", "dakika paket"]},
+    {"tur": "finance", "kelimeler": ["hesabınız", "hesabınıza", "kartınız", "kart borcu", "kredi kartı", "havale", "=eft", "=fast", "bakiye", "ödeme", "fatura", "taksit", "harcama", "hisse", "alım emri", "satım emri", "maaşınız"]},
+    {"tur": "orders", "kelimeler": ["kargo", "sipariş", "gönderi", "teslim", "kurye", "paketiniz", "dağıtım", "takip", "barkod"]},
+    {"tur": "reminders", "kelimeler": ["randevu", "rezervasyon", "hatırlatma", "bilet", "uçuş", "check-in"]}
+  ]
+}

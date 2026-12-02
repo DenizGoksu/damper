@@ -1,0 +1,22 @@
+name = "damper-api"
+main = "src/index.ts"
+compatibility_date = "2026-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+# 6 saatte bir: yeterince bildirilen kelimeler için GitHub'da öneri (PR) aç
+[triggers]
+crons = ["0 */6 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "damper"
+database_id = "BURAYA_D1_ID"   # npx wrangler d1 create damper çıktısından
+
+[vars]
+GITHUB_REPO = ""          # ör. "DenizGoksu/damper" (repo açılınca)
+MIN_REPORTERS = "3"
+DAILY_AI_LIMIT = "1000"   # günde en fazla bu kadar mesaj yapay zekâya gider (maliyet tavanı)       # bir kelimenin öneriye girmesi için gereken farklı kişi sayısı
+
+# Gizli anahtarlar (koda yazılmaz):
+#   npx wrangler secret put ANTHROPIC_API_KEY
+#   npx wrangler secret put GITHUB_TOKEN     (sadece bu repoya "contents" + "pull requests" + "issues" yazma izni)

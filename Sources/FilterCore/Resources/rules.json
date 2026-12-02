@@ -1,0 +1,650 @@
+{
+  "version": 2,
+  "threshold": 10,
+
+  "terms": [
+    { "text": "deneme bonus", "weight": 10 },
+    { "text": "bedava bonus", "weight": 10 },
+    { "text": "yatırımsız bonus", "weight": 10 },
+    { "text": "çevrimsiz bonus", "weight": 10 },
+    { "text": "kayıp bonus", "weight": 10 },
+    { "text": "hoşgeldin bonus", "weight": 10 },
+    { "text": "hoş geldin bonus", "weight": 10 },
+    { "text": "freespin", "weight": 10 },
+    { "text": "free spin", "weight": 10 },
+    { "text": "bedava spin", "weight": 10 },
+    { "text": "ücretsiz spin", "weight": 10 },
+    { "text": "canlı bahis", "weight": 10 },
+    { "text": "canlı casino", "weight": 10 },
+    { "text": "canlı rulet", "weight": 10 },
+
+    { "text": "freebet", "weight": 10 },
+    { "text": "free bet", "weight": 10 },
+    { "text": "fs kod", "weight": 8 },
+    { "text": "kayıt bonus", "weight": 8 },
+    { "text": "üyelik bonus", "weight": 8 },
+    { "text": "hediye bonus", "weight": 6 },
+    { "text": "qr bonus", "weight": 6 },
+    { "text": "yatırım şartı yok", "weight": 8 },
+    { "text": "yatırım şartsız", "weight": 8 },
+    { "text": "şartsız hediye", "weight": 5 },
+    { "text": "bonusunuz hesabınızda", "weight": 8 },
+    { "text": "havale limit", "weight": 5 },
+    { "text": "kktc lisans", "weight": 8 },
+    { "text": "yatır kazan", "weight": 6 },
+    { "text": "oyna kazan", "weight": 5 },
+    { "text": "salla kazan", "weight": 5 },
+    { "text": "77 dede", "weight": 6 },
+
+    { "text": "eski mail", "weight": 6 },
+    { "text": "eski şifre", "weight": 6 },
+    { "text": "mailinle giriş", "weight": 6 },
+    { "text": "şifrenle gir", "weight": 6 },
+    { "text": "aynı site", "weight": 8 },
+    { "text": "site aynı", "weight": 8 },
+    { "text": "farklı isim", "weight": 8 },
+    { "text": "isim farklı", "weight": 6 },
+    { "text": "çekim ver", "weight": 8 },
+    { "text": "anlık çekim", "weight": 6 },
+    { "text": "anında çekim", "weight": 6 },
+    { "text": "limitsiz çekim", "weight": 6 },
+    { "text": "hızlı çekim", "weight": 5 },
+    { "text": "çekim yap", "weight": 5 },
+    { "text": "gerçek para", "weight": 6 },
+    { "text": "bedava nakit", "weight": 6 },
+    { "text": "ödül kasası", "weight": 6 },
+    { "text": "seviye puan", "weight": 4 },
+    { "text": "max win", "weight": 6 },
+    { "text": "oynamaya başla", "weight": 5 },
+    { "text": "kripto yatırım", "weight": 6 },
+    { "text": "yatırıma özel", "weight": 5 },
+    { "text": "yüksek oran", "weight": 5 },
+    { "text": "güncel giriş", "weight": 8 },
+    { "text": "giriş adres", "weight": 6 },
+    { "text": "adresimiz değişti", "weight": 6 },
+    { "text": "yeni adresimiz", "weight": 6 },
+    { "text": "tıkla gir", "weight": 4 },
+    { "text": "kod hazır", "weight": 4 },
+    { "text": "ekstra kod", "weight": 4 },
+    { "text": "bonus kod", "weight": 5 },
+    { "text": "bonusları", "weight": 3 },
+
+    { "text": "sweet bonanza", "weight": 8 },
+    { "text": "gates of olympus", "weight": 8 },
+    { "text": "sugar rush", "weight": 6 },
+    { "text": "big bass", "weight": 6 },
+    { "text": "aviator", "weight": 6 },
+    { "text": "pragmatic play", "weight": 6 },
+    { "text": "jackpot", "weight": 6 },
+    { "text": "blackjack", "weight": 6 },
+    { "text": "rulet", "weight": 5 },
+    { "text": "slot", "weight": 5 },
+    { "text": "poker", "weight": 4 },
+    { "text": "kumar", "weight": 6 },
+    { "text": "iddaa", "weight": 3 },
+
+    { "text": "bahis", "weight": 8, "match": "contains" },
+    { "text": "casino", "weight": 8, "match": "contains" },
+    { "text": "bet", "weight": 6, "match": "exact" },
+    { "text": "spin", "weight": 4, "match": "exact" },
+    { "text": "çevrimsiz", "weight": 6 },
+    { "text": "yatırımsız", "weight": 6 },
+    { "text": "bonus", "weight": 3 },
+    { "text": "nakit", "weight": 1 },
+    { "text": "yatırım", "weight": 1 },
+    { "text": "çekim", "weight": 2 },
+    { "text": "kupon", "weight": 1 },
+
+    { "text": "betturkey", "weight": 12, "match": "contains" },
+    { "text": "multiwin", "weight": 12, "match": "contains" },
+    { "text": "casipari", "weight": 12, "match": "contains" },
+    { "text": "cratos", "weight": 10, "match": "contains" },
+    { "text": "savoy", "weight": 5, "match": "exact" },
+    { "text": "perabet", "weight": 12, "match": "contains" },
+    { "text": "kayapalazzo", "weight": 12, "match": "contains" },
+    { "text": "belatro", "weight": 12, "match": "contains" },
+    { "text": "betmen", "weight": 10, "match": "contains" },
+    { "text": "herabet", "weight": 12, "match": "contains" },
+    { "text": "kazansana", "weight": 10, "match": "contains" },
+    { "text": "slotup", "weight": 10, "match": "contains" },
+    { "text": "paranova", "weight": 8, "match": "contains" },
+    { "text": "dinamikpay", "weight": 6, "match": "contains" },
+    { "text": "jojo", "weight": 6, "match": "exact" },
+    { "text": "casipop", "weight": 12, "match": "contains" },
+    { "text": "luxor", "weight": 6, "match": "contains" },
+    { "text": "starzbet", "weight": 12, "match": "contains" },
+    { "text": "matadorbet", "weight": 12, "match": "contains" },
+    { "text": "tarafbet", "weight": 12, "match": "contains" },
+    { "text": "jojobet", "weight": 12, "match": "contains" },
+    { "text": "grandpashabet", "weight": 12, "match": "contains" },
+    { "text": "holiganbet", "weight": 12, "match": "contains" },
+    { "text": "casibom", "weight": 12, "match": "contains" },
+    { "text": "meritking", "weight": 12, "match": "contains" },
+    { "text": "onwin", "weight": 12, "match": "contains" },
+    { "text": "sekabet", "weight": 12, "match": "contains" },
+    { "text": "tipobet", "weight": 12, "match": "contains" },
+    { "text": "imajbet", "weight": 12, "match": "contains" },
+    { "text": "bets10", "weight": 12, "match": "contains" },
+    { "text": "youwin", "weight": 12, "match": "contains" },
+    { "text": "superbetin", "weight": 12, "match": "contains" },
+    { "text": "betpark", "weight": 12, "match": "contains" },
+    { "text": "pusulabet", "weight": 12, "match": "contains" },
+    { "text": "bahsegel", "weight": 12, "match": "contains" },
+    { "text": "padisahbet", "weight": 12, "match": "contains" },
+    { "text": "artemisbet", "weight": 12, "match": "contains" },
+    { "text": "betist", "weight": 12, "match": "exact" },
+    { "text": "betebet", "weight": 12, "match": "contains" },
+    { "text": "betnano", "weight": 12, "match": "contains" },
+    { "text": "betwoon", "weight": 12, "match": "contains" },
+    { "text": "sahabet", "weight": 12, "match": "contains" },
+    { "text": "kingroyal", "weight": 12, "match": "contains" },
+    { "text": "baywin", "weight": 12, "match": "contains" },
+    { "text": "vdcasino", "weight": 12, "match": "contains" },
+    { "text": "ödenmemiş geçiş", "weight": 5, "category": "dolandiricilik" },
+    { "text": "geçiş ihlali", "weight": 4, "category": "dolandiricilik" },
+    { "text": "geçiş ücreti", "weight": 2, "category": "dolandiricilik" },
+    { "text": "gümrük ücreti", "weight": 4, "category": "dolandiricilik" },
+    { "text": "gümrük vergisi", "weight": 3, "category": "dolandiricilik" },
+    { "text": "teslim edilemedi", "weight": 2, "category": "dolandiricilik" },
+    { "text": "zam farkı", "weight": 4, "category": "dolandiricilik" },
+    { "text": "cezai işlem", "weight": 3, "category": "dolandiricilik" },
+    { "text": "yasal işlem", "weight": 3, "category": "dolandiricilik" },
+    { "text": "icra takibi", "weight": 3, "category": "dolandiricilik" },
+    { "text": "son uyarı", "weight": 3, "category": "dolandiricilik" },
+    { "text": "kefilsiz", "weight": 6, "category": "kredi" },
+    { "text": "kefilsiz kredi", "weight": 4, "category": "kredi" },
+    { "text": "kara liste", "weight": 4, "category": "kredi" },
+    { "text": "elden kredi", "weight": 8, "category": "kredi" },
+    { "text": "elden nakit", "weight": 5, "category": "kredi" },
+    { "text": "evraksız", "weight": 4, "category": "kredi" },
+    { "text": "evrak istemeden", "weight": 4, "category": "kredi" },
+    { "text": "icralık", "weight": 4, "category": "kredi" },
+    { "text": "maaş haczi", "weight": 3, "category": "kredi" },
+    { "text": "borç kapatma", "weight": 6, "category": "kredi" },
+    { "text": "vip grup", "weight": 6, "category": "yatirim" },
+    { "text": "vip grub", "weight": 6, "category": "yatirim" },
+    { "text": "borsa grub", "weight": 5, "category": "yatirim" },
+    { "text": "borsa grup", "weight": 5, "category": "yatirim" },
+    { "text": "hisse önerileri", "weight": 5, "category": "yatirim" },
+    { "text": "hisse tavsiye", "weight": 5, "category": "yatirim" },
+    { "text": "sinyal grub", "weight": 5, "category": "yatirim" },
+    { "text": "garantili kazanç", "weight": 8, "category": "yatirim" },
+    { "text": "garantili getiri", "weight": 8, "category": "yatirim" },
+    { "text": "pasif gelir", "weight": 4, "category": "yatirim" },
+    { "text": "whatsapp grub", "weight": 4, "category": "yatirim" },
+    { "text": "telegram kanal", "weight": 4, "category": "yatirim" },
+    { "text": "evden çalış", "weight": 5, "category": "is" },
+    { "text": "evden para kazan", "weight": 6, "category": "is" },
+    { "text": "ek gelir", "weight": 4, "category": "is" },
+    { "text": "görev başı", "weight": 5, "category": "is" }
+  ],
+
+  "safe": [
+    { "text": "doğrulama kod", "weight": -15 },
+    { "text": "onay kod", "weight": -12 },
+    { "text": "güvenlik kod", "weight": -12 },
+    { "text": "tek kullanımlık", "weight": -12 },
+    { "text": "kimseyle paylaşma", "weight": -10 },
+    { "text": "şifreniz", "weight": -6 },
+    { "text": "kargo", "weight": -8 },
+    { "text": "gönderiniz", "weight": -8 },
+    { "text": "siparişiniz", "weight": -8 },
+    { "text": "takip no", "weight": -8 },
+    { "text": "takip numara", "weight": -8 },
+    { "text": "teslim", "weight": -6 },
+    { "text": "kuryemiz", "weight": -6 },
+    { "text": "iade talebi", "weight": -6 },
+    { "text": "randevu", "weight": -6 },
+    { "text": "e-devlet", "weight": -8 },
+    { "text": "bonus kart", "weight": -8 },
+    { "text": "bonus card", "weight": -8 },
+    { "text": "bonusflaş", "weight": -8 },
+    { "text": "nakit iade", "weight": -3 },
+    { "text": "mersis", "weight": -3 }
+  ],
+
+  "patterns": [
+    {
+      "name": "tutar + bonus/spin/nakit",
+      "regex": "\\b\\d{2,6} (tl |try |lira )?(adet )?(deneme|bonus|freespin|free spin|fs|spin|bedava)",
+      "weight": 6
+    },
+    {
+      "name": "tutar + nakit",
+      "regex": "\\b\\d{2,6} (tl |try |lira )?nakit",
+      "weight": 3
+    },
+    {
+      "name": "yüzde + bonus",
+      "regex": "yuzde \\d{2,4}( [a-z0-9]+){0,4} (bonus|kayip|cashback|yatirim)",
+      "weight": 5
+    },
+    {
+      "name": "tutar hesabınızda",
+      "regex": "\\b\\d{3,6} (tl |try |lira )?(nakit )?(kullanici )?hesabin(iz)?da\\b",
+      "weight": 5
+    },
+    {
+      "name": "yüzde + çevrimsiz",
+      "regex": "yuzde \\d{2,3} (cevrimsiz|sartsiz|kayip|yatirim)",
+      "weight": 5
+    },
+    {
+      "name": "tekrarlı rakam tutarı (777, 7777)",
+      "regex": "\\b(7{3,4}|1{4}) tl\\b",
+      "weight": 4
+    },
+    { "name": "adres eksik/hatalı", "regex": "\\badres\\w* (bilgi\\w* )?(eksik|hatal|yetersiz|gecersiz)", "weight": 5, "category": "dolandiricilik" },
+    { "name": "hesap bloke", "regex": "\\bhesap\\w*( \\w+){0,4} (bloke|askiya|kisitla|dondur)", "weight": 5, "category": "dolandiricilik" },
+    { "name": "ödenmezse yaptırım", "regex": "\\b(odeme yapilmaz|odenmez|odemezseniz)", "weight": 4, "category": "dolandiricilik" },
+    { "name": "bilgi güncelleme", "regex": "\\b(bilgi\\w* |adres\\w* )?guncelle(yin|yiniz|meniz|mek icin|mezseniz)", "weight": 3, "category": "dolandiricilik" },
+    { "name": "almak için tıkla", "regex": "\\b(almak|odemek|sorgulamak) icin (tikla|linke|baglanti|asagidaki)", "weight": 4, "category": "dolandiricilik" },
+    { "name": "borç kapatıyoruz", "regex": "\\bborc\\w*( \\w+){0,3} kapat(iyoruz|ilir|iyor)", "weight": 6, "category": "kredi" },
+    { "name": "sicile bakmadan kredi", "regex": "\\b(sicil|kkb|kredi not)\\w*( \\w+){0,2} (bakilmaksizin|takilmadan|dusuk|bozuk|onemli degil)", "weight": 8, "category": "kredi" },
+    { "name": "yüzde getiri", "regex": "\\byuzde \\d{1,3} (garantili |net |sabit )?(getiri|kazanc|kar)\\b", "weight": 5, "category": "yatirim" },
+    { "name": "günlük tutar kazanç", "regex": "\\bgunluk \\d{3,5} (tl |lira )?(kazan|gelir)", "weight": 5, "category": "is" },
+    { "name": "beğenerek para", "regex": "\\bbegen\\w* (yaparak |yap )?(para|gunluk|kazan)", "weight": 6, "category": "is" }
+  ],
+
+  "urls": {
+    "shorteners": [
+      "t.ly", "tly.ac", "bit.ly", "bitly.com", "tinyurl.com", "cutt.ly", "rebrand.ly",
+      "is.gd", "v.gd", "shorturl.at", "rb.gy", "ow.ly", "s.id", "tiny.cc", "s.gy",
+      "short.gy", "bit.do", "gg.gg", "tr.link", "bosgit.com", "t2m.io", "t.me"
+    ],
+    "shortenerWeight": 4,
+    "suspiciousTlds": [
+      "bet", "casino", "poker", "games", "win", "vip", "xyz", "top", "click", "site",
+      "online", "live", "fun", "icu", "cyou", "sbs", "cfd", "bond", "buzz", "rest", "lol", "link"
+    ],
+    "tldWeight": 3,
+    "hostKeywords": [
+      { "text": "bet", "weight": 8 },
+      { "text": "bahis", "weight": 8 },
+      { "text": "bahs", "weight": 6 },
+      { "text": "casino", "weight": 8 },
+      { "text": "casi", "weight": 4 },
+      { "text": "slot", "weight": 8 },
+      { "text": "spin", "weight": 6 },
+      { "text": "kumar", "weight": 8 },
+      { "text": "kazan", "weight": 5 },
+      { "text": "giris", "weight": 5 }
+    ],
+    "numberedHostWeight": 3
+  },
+
+  "betSuffix": {
+    "weight": 5,
+    "minLength": 6,
+    "exceptions": [
+      "sohbet", "muhabbet", "mahabbet", "gurbet", "ragbet", "akibet", "nobet", "rekabet",
+      "isabet", "musibet", "garabet", "icabet", "alfabet", "diyabet", "elizabet"
+    ]
+  },
+
+  "impersonation": {
+    "weight": 6,
+    "shortenerWeight": 4,
+    "lookalikeWeight": 5,
+    "phoneSenderWeight": 4,
+    "trustedDomains": [
+      "gov.tr",
+      "edu.tr",
+      "ty.gl",
+      "apple.com",
+      "google.com"
+    ],
+    "brands": [
+      {
+        "name": "PTT",
+        "aliases": [
+          "ptt",
+          "pttavm"
+        ],
+        "domains": [
+          "ptt.gov.tr",
+          "pttavm.com"
+        ],
+        "hostHints": [
+          "ptt"
+        ]
+      },
+      {
+        "name": "Yurtiçi Kargo",
+        "aliases": [
+          "yurtiçi kargo",
+          "yurtiçi"
+        ],
+        "domains": [
+          "yurticikargo.com"
+        ],
+        "hostHints": [
+          "yurtici"
+        ]
+      },
+      {
+        "name": "Aras Kargo",
+        "aliases": [
+          "aras kargo"
+        ],
+        "domains": [
+          "araskargo.com.tr"
+        ],
+        "hostHints": [
+          "araskargo"
+        ]
+      },
+      {
+        "name": "MNG Kargo",
+        "aliases": [
+          "mng kargo",
+          "mng",
+          "dhl"
+        ],
+        "domains": [
+          "mngkargo.com.tr",
+          "dhlecommerce.com.tr",
+          "dhl.com"
+        ],
+        "hostHints": [
+          "mng",
+          "dhl"
+        ]
+      },
+      {
+        "name": "Sürat Kargo",
+        "aliases": [
+          "sürat kargo"
+        ],
+        "domains": [
+          "suratkargo.com.tr"
+        ],
+        "hostHints": [
+          "surat"
+        ]
+      },
+      {
+        "name": "HepsiJET",
+        "aliases": [
+          "hepsijet"
+        ],
+        "domains": [
+          "hepsijet.com"
+        ],
+        "hostHints": [
+          "hepsijet"
+        ]
+      },
+      {
+        "name": "Trendyol",
+        "aliases": [
+          "trendyol"
+        ],
+        "domains": [
+          "trendyol.com"
+        ],
+        "hostHints": [
+          "trendyol"
+        ]
+      },
+      {
+        "name": "Hepsiburada",
+        "aliases": [
+          "hepsiburada"
+        ],
+        "domains": [
+          "hepsiburada.com"
+        ],
+        "hostHints": [
+          "hepsiburada"
+        ]
+      },
+      {
+        "name": "e-Devlet",
+        "aliases": [
+          "e-devlet",
+          "edevlet"
+        ],
+        "domains": [
+          "turkiye.gov.tr"
+        ],
+        "hostHints": [
+          "edevlet",
+          "turkiyegov",
+          "egov"
+        ]
+      },
+      {
+        "name": "HGS/OGS",
+        "aliases": [
+          "hgs",
+          "ogs"
+        ],
+        "domains": [
+          "kgm.gov.tr"
+        ],
+        "hostHints": [
+          "hgs",
+          "ogs",
+          "kgm"
+        ]
+      },
+      {
+        "name": "SGK",
+        "aliases": [
+          "sgk",
+          "gss"
+        ],
+        "domains": [
+          "sgk.gov.tr"
+        ],
+        "hostHints": [
+          "sgk",
+          "gss"
+        ]
+      },
+      {
+        "name": "Emniyet",
+        "aliases": [
+          "egm",
+          "emniyet",
+          "trafik ceza"
+        ],
+        "domains": [
+          "egm.gov.tr"
+        ],
+        "hostHints": [
+          "egm",
+          "emniyet",
+          "ceza"
+        ]
+      },
+      {
+        "name": "Gelir İdaresi",
+        "aliases": [
+          "gib",
+          "gelir idaresi",
+          "vergi dairesi"
+        ],
+        "domains": [
+          "gib.gov.tr"
+        ],
+        "hostHints": [
+          "gib",
+          "vergi"
+        ]
+      },
+      {
+        "name": "Ziraat Bankası",
+        "aliases": [
+          "ziraat"
+        ],
+        "domains": [
+          "ziraatbank.com.tr",
+          "bankkart.com.tr"
+        ],
+        "hostHints": [
+          "ziraat"
+        ]
+      },
+      {
+        "name": "Garanti BBVA",
+        "aliases": [
+          "garanti bbva",
+          "garantibbva"
+        ],
+        "domains": [
+          "garantibbva.com.tr",
+          "bonus.com.tr"
+        ],
+        "hostHints": [
+          "garanti",
+          "bbva"
+        ]
+      },
+      {
+        "name": "Akbank",
+        "aliases": [
+          "akbank"
+        ],
+        "domains": [
+          "akbank.com",
+          "axess.com.tr"
+        ],
+        "hostHints": [
+          "akbank"
+        ]
+      },
+      {
+        "name": "İş Bankası",
+        "aliases": [
+          "iş bankası",
+          "işbank",
+          "isbank"
+        ],
+        "domains": [
+          "isbank.com.tr",
+          "maximum.com.tr"
+        ],
+        "hostHints": [
+          "isbank",
+          "isbankasi"
+        ]
+      },
+      {
+        "name": "Yapı Kredi",
+        "aliases": [
+          "yapı kredi",
+          "yapıkredi"
+        ],
+        "domains": [
+          "yapikredi.com.tr",
+          "worldcard.com.tr"
+        ],
+        "hostHints": [
+          "yapikredi"
+        ]
+      },
+      {
+        "name": "Halkbank",
+        "aliases": [
+          "halkbank"
+        ],
+        "domains": [
+          "halkbank.com.tr"
+        ],
+        "hostHints": [
+          "halkbank"
+        ]
+      },
+      {
+        "name": "VakıfBank",
+        "aliases": [
+          "vakıfbank",
+          "vakıf bank"
+        ],
+        "domains": [
+          "vakifbank.com.tr"
+        ],
+        "hostHints": [
+          "vakif"
+        ]
+      },
+      {
+        "name": "QNB / Enpara",
+        "aliases": [
+          "qnb",
+          "enpara"
+        ],
+        "domains": [
+          "qnb.com.tr",
+          "enpara.com"
+        ],
+        "hostHints": [
+          "qnb",
+          "enpara"
+        ]
+      },
+      {
+        "name": "DenizBank",
+        "aliases": [
+          "denizbank"
+        ],
+        "domains": [
+          "denizbank.com"
+        ],
+        "hostHints": [
+          "denizbank"
+        ]
+      },
+      {
+        "name": "Papara",
+        "aliases": [
+          "papara"
+        ],
+        "domains": [
+          "papara.com"
+        ],
+        "hostHints": [
+          "papara"
+        ]
+      },
+      {
+        "name": "Turkcell",
+        "aliases": [
+          "turkcell"
+        ],
+        "domains": [
+          "turkcell.com.tr"
+        ],
+        "hostHints": [
+          "turkcell"
+        ]
+      },
+      {
+        "name": "Vodafone",
+        "aliases": [
+          "vodafone"
+        ],
+        "domains": [
+          "vodafone.com.tr"
+        ],
+        "hostHints": [
+          "vodafone"
+        ]
+      },
+      {
+        "name": "Türk Telekom",
+        "aliases": [
+          "türk telekom"
+        ],
+        "domains": [
+          "turktelekom.com.tr"
+        ],
+        "hostHints": [
+          "turktelekom"
+        ]
+      }
+    ]
+  }
+}

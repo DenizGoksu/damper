@@ -1,0 +1,1882 @@
+{
+  "sourceLanguage": "tr",
+  "version": "1.0",
+  "strings": {
+    "\"%@\" ifadesi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The phrase \"%@\""
+          }
+        }
+      }
+    },
+    "\"%@\" ile başlayan kelimeler: %@, %@365, %@park": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Words starting with \"%@\": %@, %@365, %@park"
+          }
+        }
+      }
+    },
+    "\"Tam kelime\" seçmeyi düşün.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consider choosing \"Whole word\"."
+          }
+        }
+      }
+    },
+    "%@ adına başka adres: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other address in the name of %@: %@"
+          }
+        }
+      }
+    },
+    "%@ adına kısa link: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Short link in the name of %@: %@"
+          }
+        }
+      }
+    },
+    "%@ adına normal numaradan": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From a regular number in the name of %@"
+          }
+        }
+      }
+    },
+    "%@ hep dursun": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always stop %@"
+          }
+        }
+      }
+    },
+    "%@ hep geçsin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always let %@ through"
+          }
+        }
+      }
+    },
+    "%@ mesajı. Mesajlar'da Filtreler › İşlemler'de durur, bildirimi gelir.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ message. Sits in Messages under Filters › Transactions; you still get a notification."
+          }
+        }
+      }
+    },
+    "%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        }
+      }
+    },
+    "%lld kelime eklendi.": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld word added."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld words added."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld puan": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld point"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld points"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld saat": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld hour"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld hours"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "+90 dışındaki numaralardan gelen SMS'leri Gereksiz'e atarım. Yurt dışından mesaj bekliyorsan numarayı Hep geçir'e ekle.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I send SMS from numbers outside +90 to Junk. If you expect messages from abroad, add the number to Always allow."
+          }
+        }
+      }
+    },
+    "0850 ile başlayan numaralardan gelen SMS'leri kapakta tutarım. Bildirimlerini 0850'den gönderen bir firma varsa adını ya da numarasını Hep geçir'e ekle.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I hold back SMS from numbers starting with 0850. If a company sends you notifications from an 0850 number, add its name or number to Always allow."
+          }
+        }
+      }
+    },
+    "0850 numaralarını durdur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop 0850 numbers"
+          }
+        }
+      }
+    },
+    "0850 numarası": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0850 number"
+          }
+        }
+      }
+    },
+    "Akıllı filtre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smart filter"
+          }
+        }
+      }
+    },
+    "Akıllı filtre: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smart filter: %@"
+          }
+        }
+      }
+    },
+    "Ayarlar › Mesajlar'a gir.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings › Messages."
+          }
+        }
+      }
+    },
+    "Ayarlar › Uygulamalar › Mesajlar'a gir.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings › Apps › Messages."
+          }
+        }
+      }
+    },
+    "Ayarlar'ı aç": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        }
+      }
+    },
+    "Bahis / kumar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Betting / gambling"
+          }
+        }
+      }
+    },
+    "Bahis, dolandırıcılık, sahte kredi ve iş teklifleri. Bildirim gelmez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Betting, scams, fake loans and job offers. No notifications."
+          }
+        }
+      }
+    },
+    "Banka / ödeme": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bank / payment"
+          }
+        }
+      }
+    },
+    "Basılı tutarak nasıl eşleşeceğini değiştirebilirsin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touch and hold to change how it matches"
+          }
+        }
+      }
+    },
+    "Başı": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starts"
+          }
+        }
+      }
+    },
+    "Bence: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My take: %@"
+          }
+        }
+      }
+    },
+    "Bence: %@ mesajı": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My take: %@ message"
+          }
+        }
+      }
+    },
+    "Bence: normal bir reklam": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My take: a regular ad"
+          }
+        }
+      }
+    },
+    "Bence: normal mesaj": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My take: a normal message"
+          }
+        }
+      }
+    },
+    "Bildir, listeye eklensin; herkes korunsun.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report it so it gets on the list and everyone is protected."
+          }
+        }
+      }
+    },
+    "Bildirimler yapay zekâyla incelenir. Birden fazla kişinin bildirdiği spam kalıpları, kontrol edildikten sonra herkesin listesine eklenir.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reports are reviewed with AI. Spam patterns reported by several people are added to everyone's list after a check."
+          }
+        }
+      }
+    },
+    "Bilinmeyen ve Spam'e dokun.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap Unknown & Spam."
+          }
+        }
+      }
+    },
+    "Bir süreliğine tanımadığın numaralardan gelen her şeyi Gereksiz'e atarım. Doğrulama kodu, kargo ve banka mesajları yine gelir. Süre bitince kendiliğimden normale dönerim.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For a while I send everything from unknown numbers to Junk. Verification codes, delivery and bank messages still come through. When time is up I go back to normal on my own."
+          }
+        }
+      }
+    },
+    "Bitti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "Bu bahis sitesini ihbar et": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report this betting site"
+          }
+        }
+      }
+    },
+    "Bu bir spam, kaçırdın": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is spam, you missed it"
+          }
+        }
+      }
+    },
+    "Bu göndericiden gelen mesajları bir daha hiç durdurmam.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I'll never stop messages from this sender again."
+          }
+        }
+      }
+    },
+    "Bu kelimeler geçen mesajları da durdur:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Also stop messages containing these words:"
+          }
+        }
+      }
+    },
+    "Bu mesaj ne?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What is this message?"
+          }
+        }
+      }
+    },
+    "Bu normal bir mesaj, yanlış durdurdun": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is a normal message, you stopped it by mistake"
+          }
+        }
+      }
+    },
+    "Damper": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Damper"
+          }
+        }
+      }
+    },
+    "Damper %@ · ücretsiz, reklamsız, açık kaynak": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Damper %@ · free, no ads, open source"
+          }
+        }
+      }
+    },
+    "Damper'in engellediği ama aslında normal olan bir mesaj.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A message Damper blocked that is actually normal."
+          }
+        }
+      }
+    },
+    "Damper'in engellemediği bir bahis, dolandırıcılık ya da benzeri istenmeyen mesaj.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A betting, scam or similar unwanted message Damper didn't block."
+          }
+        }
+      }
+    },
+    "Dene": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test"
+          }
+        }
+      }
+    },
+    "Devrede": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active"
+          }
+        }
+      }
+    },
+    "Devreye al": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn it on"
+          }
+        }
+      }
+    },
+    "Dikkat: %@ gibi normal kelimeleri de yakalar. %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Careful: this also catches normal words like %@. %@"
+          }
+        }
+      }
+    },
+    "Dolandırıcılık şüphesi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspected scam"
+          }
+        }
+      }
+    },
+    "Ekle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        }
+      }
+    },
+    "Ekran görüntüsü telefonundan çıkmaz; içindeki yazı telefonda okunur.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The screenshot never leaves your phone; its text is read on the device."
+          }
+        }
+      }
+    },
+    "Ekran görüntüsünden oku": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read from a screenshot"
+          }
+        }
+      }
+    },
+    "Gelen kutuna normal şekilde düşer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lands in your inbox as usual."
+          }
+        }
+      }
+    },
+    "Gereksiz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Junk"
+          }
+        }
+      }
+    },
+    "Gereksiz değil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not junk"
+          }
+        }
+      }
+    },
+    "Geçebilir.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lets it through."
+          }
+        }
+      }
+    },
+    "Gizlenmiş resmi adres: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disguised official address: %@"
+          }
+        }
+      }
+    },
+    "Gönder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send"
+          }
+        }
+      }
+    },
+    "Gönderici (isteğe bağlı): ad ya da numara": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sender (optional): name or number"
+          }
+        }
+      }
+    },
+    "Gönderilecek metin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text to send"
+          }
+        }
+      }
+    },
+    "Güncelleme şu an yapılamadı. İnternet bağlantını kontrol et.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't update right now. Check your internet connection."
+          }
+        }
+      }
+    },
+    "Hep durdur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always block"
+          }
+        }
+      }
+    },
+    "Hep geçir": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always allow"
+          }
+        }
+      }
+    },
+    "Kalan süre: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Time left: %@"
+          }
+        }
+      }
+    },
+    "Kapak kapalı.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gate closed."
+          }
+        }
+      }
+    },
+    "Kapak tamamen kapalı": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gate fully closed"
+          }
+        }
+      }
+    },
+    "Kapakta kalan mesajı silmem. Mesajlar uygulamasında Filtreler › Gereksiz klasöründe durur.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I don't delete what I hold back. It stays in Messages under Filters › Junk."
+          }
+        }
+      }
+    },
+    "Kapakta kalır.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Held back."
+          }
+        }
+      }
+    },
+    "Kapalı: bahis ve dolandırıcılık dışındaki her şey gelen kutusuna düşer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off: everything except betting and scams lands in your inbox."
+          }
+        }
+      }
+    },
+    "Kargo / sipariş": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delivery / order"
+          }
+        }
+      }
+    },
+    "Kargo, banka şifresi ve alışveriş bildirimleri her zaman geçer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delivery updates, bank codes and shopping notifications always get through."
+          }
+        }
+      }
+    },
+    "Kargo, banka, doğrulama kodu, fatura, randevu.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deliveries, banks, verification codes, bills, appointments."
+          }
+        }
+      }
+    },
+    "Kaynağında durdur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop it at the source"
+          }
+        }
+      }
+    },
+    "Kaç saat açık kalsın?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How many hours should it stay on?"
+          }
+        }
+      }
+    },
+    "Kaçırdığım bir mesaj mı var?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Did I miss a message?"
+          }
+        }
+      }
+    },
+    "Kelime listesi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word list"
+          }
+        }
+      }
+    },
+    "Kelime, gönderici ya da numara ekle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a word, sender or number"
+          }
+        }
+      }
+    },
+    "Kelimenin başı": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start of word"
+          }
+        }
+      }
+    },
+    "Kelimenin herhangi bir yerinde: süper%@, %@park": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anywhere in a word: super%@, %@park"
+          }
+        }
+      }
+    },
+    "Kelimenin içinde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inside a word"
+          }
+        }
+      }
+    },
+    "Kendiliğinden kapanacağı saat: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turns off by itself at %@"
+          }
+        }
+      }
+    },
+    "Kod / güvenlik": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code / security"
+          }
+        }
+      }
+    },
+    "Kurallar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rules"
+          }
+        }
+      }
+    },
+    "Kurallarım": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My Rules"
+          }
+        }
+      }
+    },
+    "Kısa link: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Short link: %@"
+          }
+        }
+      }
+    },
+    "Linkte '%@': %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "'%@' in link: %@"
+          }
+        }
+      }
+    },
+    "Liste güncellendi (sürüm %lld).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "List updated (version %lld)."
+          }
+        }
+      }
+    },
+    "Liste v%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "List v%lld"
+          }
+        }
+      }
+    },
+    "Liste zaten güncel.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The list is already up to date."
+          }
+        }
+      }
+    },
+    "Listendeki \"%@\"": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\"%@\" from your list"
+          }
+        }
+      }
+    },
+    "Listendeki gönderici: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sender from your list: %@"
+          }
+        }
+      }
+    },
+    "Listeyi yedekle / paylaş": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back up / share list"
+          }
+        }
+      }
+    },
+    "Markaların reklam SMS'lerini e-Devlet şifrenle İYS'den tek tek ya da toptan kapat.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off brands' ad SMS one by one or all at once on İYS with your e-Devlet password."
+          }
+        }
+      }
+    },
+    "Mağaza ve operatör reklamları. Engellenmez, kenara ayrılır.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Store and carrier ads. Not blocked, just set aside."
+          }
+        }
+      }
+    },
+    "Mesaj bildir": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report a message"
+          }
+        }
+      }
+    },
+    "Mesajda ya da gönderici adında / numarasında geçerse her zaman kapakta tutarım. Örn: yeni çıkan bir bahis sitesinin adı ya da 0850 222.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If it appears in the message or the sender's name or number, I always hold it back. E.g. the name of a new betting site, or 0850 222."
+          }
+        }
+      }
+    },
+    "Mesajda ya da göndericide geçerse hiç dokunmam. Örn: alışveriş yaptığın bir mağazanın adı ya da bir numara.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If it appears in the message or the sender, I never touch it. E.g. the name of a store you shop at, or a number."
+          }
+        }
+      }
+    },
+    "Mesajdaki site adresini ihbarweb.org.tr'ye bildir; site erişime kapatılabilir.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report the site address in the message to ihbarweb.org.tr; the site can be blocked."
+          }
+        }
+      }
+    },
+    "Mesajdaki site adresini ihbarweb.org.tr'ye bildirirsen site erişime kapatılabilir.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you report the site address to ihbarweb.org.tr, the site can be blocked."
+          }
+        }
+      }
+    },
+    "Mesajlar uygulamasında sol üstteki Filtreler'den bu klasörleri görürsün.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can see these folders under Filters at the top left of the Messages app."
+          }
+        }
+      }
+    },
+    "Mesajlar'da Filtreler › Gereksiz klasörüne gider, bildirim gelmez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goes to Filters › Junk in Messages, with no notification."
+          }
+        }
+      }
+    },
+    "Mesajlar'da SMS'e basılı tut › Kopyala, sonra buraya yapıştır. Ne karar vereceğimi ve nedenini gösteririm.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Messages, touch and hold the SMS › Copy, then paste it here. I'll show what I'd decide and why."
+          }
+        }
+      }
+    },
+    "Mesajlar'da nereye gider?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where does it go in Messages?"
+          }
+        }
+      }
+    },
+    "Mesajların telefonundan hiçbir yere gitmez. İnternete yalnızca kelime listemi güncellemek için çıkarım.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your messages never leave your phone. I only go online to update my word list."
+          }
+        }
+      }
+    },
+    "Mesajı yapıştır ya da ekran görüntüsü seç…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste the message or pick a screenshot…"
+          }
+        }
+      }
+    },
+    "Nasıl eşleşsin?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How should it match?"
+          }
+        }
+      }
+    },
+    "Ne oldu?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What happened?"
+          }
+        }
+      }
+    },
+    "Neden?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why?"
+          }
+        }
+      }
+    },
+    "Normal": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        }
+      }
+    },
+    "Normal bir reklam. Engellenmez; Mesajlar'da Filtreler › Promosyonlar'a ayrılır.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A regular ad. Not blocked; set aside in Messages under Filters › Promotions."
+          }
+        }
+      }
+    },
+    "Numaralı alan adı: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Numbered domain: %@"
+          }
+        }
+      }
+    },
+    "Operatör": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carrier"
+          }
+        }
+      }
+    },
+    "Panoda metin yok.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No text on the clipboard."
+          }
+        }
+      }
+    },
+    "Panodan içe aktar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import from clipboard"
+          }
+        }
+      }
+    },
+    "Promosyonlar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Promotions"
+          }
+        }
+      }
+    },
+    "Promosyonlar'a gider.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goes to Promotions."
+          }
+        }
+      }
+    },
+    "Randevu / bilet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appointment / ticket"
+          }
+        }
+      }
+    },
+    "Rehberindeki kişilerin mesajlarına hiç bakmam.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I never look at messages from your contacts."
+          }
+        }
+      }
+    },
+    "Reklam": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ad"
+          }
+        }
+      }
+    },
+    "Resmi kurum": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Government"
+          }
+        }
+      }
+    },
+    "SMS Filtreleme altında Damper'i seç.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Under SMS Filtering, choose Damper."
+          }
+        }
+      }
+    },
+    "SMS bombardımanı mı var?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Getting flooded with SMS?"
+          }
+        }
+      }
+    },
+    "SMS bombardımanı mı var? Açınca, seçtiğin süre boyunca tanımadığın numaralardan gelen her şeyi Gereksiz'e atarım. Doğrulama kodu, kargo ve banka mesajları yine gelir. Süre bitince kendiliğimden kapanırım.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Getting flooded with SMS? Turn it on and for the time you pick I'll send everything from unknown numbers to Junk. Verification codes, delivery and bank messages still come through. When time is up I turn off on my own."
+          }
+        }
+      }
+    },
+    "Sadece tek başına \"%@\" yazılırsa": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only when \"%@\" stands alone"
+          }
+        }
+      }
+    },
+    "Sahte %@ adresi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fake %@ address"
+          }
+        }
+      }
+    },
+    "Sahte iş teklifi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fake job offer"
+          }
+        }
+      }
+    },
+    "Sahte yatırım": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fake investment"
+          }
+        }
+      }
+    },
+    "Saldırı modu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attack mode"
+          }
+        }
+      }
+    },
+    "Saldırı modu açık": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attack mode on"
+          }
+        }
+      }
+    },
+    "Sağlık": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Health"
+          }
+        }
+      }
+    },
+    "Senin kuralın": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your rule"
+          }
+        }
+      }
+    },
+    "Seçtiklerin Damper'daki Kurallarım listene eklenir. Hiçbir şey internete gönderilmez. Bitirmek için Bitti'ye dokun.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you pick is added to My Rules in Damper. Nothing is sent over the internet. Tap Done to finish."
+          }
+        }
+      }
+    },
+    "Son güncelleme": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last updated"
+          }
+        }
+      }
+    },
+    "Sözüm": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My promise"
+          }
+        }
+      }
+    },
+    "Süre dolunca kendiliğimden kapanırım; istersen daha önce de kapatabilirsin.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I turn off when time is up; you can also turn me off earlier."
+          }
+        }
+      }
+    },
+    "Sürüm": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        }
+      }
+    },
+    "Sıkı mod": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strict mode"
+          }
+        }
+      }
+    },
+    "Sınır %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Threshold %lld"
+          }
+        }
+      }
+    },
+    "Tam kelime": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whole word"
+          }
+        }
+      }
+    },
+    "Tamam": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Tanımadığın numaralardan gelen her SMS Gereksiz'e gidiyor. Doğrulama kodu, kargo ve banka mesajları ile Hep geçir listen yine geçer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every SMS from unknown numbers goes to Junk. Verification codes, delivery and bank messages, and your Always allow list still get through."
+          }
+        }
+      }
+    },
+    "Tanımadığın numaralardan gelen her SMS önce bana uğrar. Kurallarım ve akıllı filtrem birlikte karar verir; kargon, bankan ve tanıdıkların her zamanki gibi geçer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every SMS from numbers you don't know stops by me first. My rules and smart filter decide together; your deliveries, bank and people you know get through as usual."
+          }
+        }
+      }
+    },
+    "Telefonda çalışan küçük bir model, kurallarımın tanımadığı yeni bahis ve dolandırıcılık mesajlarını sezmeme yardım eder. Tek başına mesaj engellemez; internete çıkmaz.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A small model running on your phone helps me spot new betting and scam messages my rules don't know yet. It never blocks a message on its own and never goes online."
+          }
+        }
+      }
+    },
+    "Temiz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean"
+          }
+        }
+      }
+    },
+    "Temizle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        }
+      }
+    },
+    "Vazgeç": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "Yasa dışı bahsi ihbar et": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report illegal betting"
+          }
+        }
+      }
+    },
+    "Yasa dışı kredi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Illegal loan"
+          }
+        }
+      }
+    },
+    "Yasal reklamlardan çık": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opt out of legal ads"
+          }
+        }
+      }
+    },
+    "Yedekle ve içe aktar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back up and import"
+          }
+        }
+      }
+    },
+    "Yeni liste güvenlik kontrolünden geçemedi, mevcut liste kullanılmaya devam ediyor.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The new list failed the safety check; the current list stays in use."
+          }
+        }
+      }
+    },
+    "Yurt dışı numaralarını durdur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop foreign numbers"
+          }
+        }
+      }
+    },
+    "Yurt dışı numarası": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foreign number"
+          }
+        }
+      }
+    },
+    "adres eksik/hatalı": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "address missing/wrong"
+          }
+        }
+      }
+    },
+    "almak için tıkla": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "click to claim"
+          }
+        }
+      }
+    },
+    "beğenerek para": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "money for likes"
+          }
+        }
+      }
+    },
+    "bilgi güncelleme": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "update your details"
+          }
+        }
+      }
+    },
+    "borç kapatıyoruz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "we pay off debts"
+          }
+        }
+      }
+    },
+    "günlük tutar kazanç": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "daily earnings amount"
+          }
+        }
+      }
+    },
+    "hesap bloke": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "account blocked"
+          }
+        }
+      }
+    },
+    "sicile bakmadan kredi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "loan without credit check"
+          }
+        }
+      }
+    },
+    "tekrarlı rakam tutarı (777, 7777)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "repeated-digit amount (777, 7777)"
+          }
+        }
+      }
+    },
+    "tutar + bonus/spin/nakit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "amount + bonus/spin/cash"
+          }
+        }
+      }
+    },
+    "tutar + nakit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "amount + cash"
+          }
+        }
+      }
+    },
+    "tutar hesabınızda": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "amount in your account"
+          }
+        }
+      }
+    },
+    "yüzde + bonus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "percent + bonus"
+          }
+        }
+      }
+    },
+    "yüzde + çevrimsiz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "percent + no wagering"
+          }
+        }
+      }
+    },
+    "yüzde getiri": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "percent return"
+          }
+        }
+      }
+    },
+    "Çok spam alıyorsan aç. Daha az mesaj kaçar; ama nadiren normal bir mesaj da kapakta kalabilir.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on if you get a lot of spam. Fewer messages slip through, but occasionally a normal one may be held back."
+          }
+        }
+      }
+    },
+    "ödenmezse yaptırım": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "penalty if unpaid"
+          }
+        }
+      }
+    },
+    "İnternete çıkmam. Mesajların telefonundan bir yere gitmez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I don't go online. Your messages never leave your phone."
+          }
+        }
+      }
+    },
+    "İsim, telefon numarası, e-posta ve uzun numaralar otomatik silindi. Yine de kişisel bir bilgi kaldıysa yukarıdan silebilirsin.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Names, phone numbers, emails and long numbers were removed automatically. If any personal info is left, you can delete it above."
+          }
+        }
+      }
+    },
+    "İçinde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inside"
+          }
+        }
+      }
+    },
+    "İşlem": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transaction"
+          }
+        }
+      }
+    },
+    "İşlemler": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transactions"
+          }
+        }
+      }
+    },
+    "İşlemler ve Promosyonlar'a ayır": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort into Transactions and Promotions"
+          }
+        }
+      }
+    },
+    "İşlemler'e gider.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goes to Transactions."
+          }
+        }
+      }
+    },
+    "Şimdi güncelle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update now"
+          }
+        }
+      }
+    },
+    "Şimdi kapat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off now"
+          }
+        }
+      }
+    },
+    "Şüphelendiğin SMS'i buraya yapıştır…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste a suspicious SMS here…"
+          }
+        }
+      }
+    },
+    "Şüpheli uzantı: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspicious domain ending: %@"
+          }
+        }
+      }
+    },
+    "…bet ile biten: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ends in …bet: %@"
+          }
+        }
+      }
+    }
+  }
+}

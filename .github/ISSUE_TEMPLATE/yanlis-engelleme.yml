@@ -1,0 +1,20 @@
+name: Yanlış engelleme
+description: Damper'in yanlışlıkla engellediği normal bir mesajı bildir
+labels: [yanlis-engelleme]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bu bizim için en önemli bildirim türü. Normal mesajların engellenmemesi önceliğimiz.
+        **Göndermeden önce** kişisel bilgileri (isim, numara, şifre, kod) sil.
+  - type: textarea
+    id: mesaj
+    attributes:
+      label: Mesaj metni
+    validations:
+      required: true
+  - type: input
+    id: kimden
+    attributes:
+      label: Kimden geldi?
+      description: Örn. Trendyol, Yurtiçi Kargo, banka adı.

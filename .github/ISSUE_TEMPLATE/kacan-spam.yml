@@ -1,0 +1,22 @@
+name: Kaçan spam
+description: Damper'in engellemediği bir bahis/kumar SMS'ini bildir
+labels: [kacan-spam]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Teşekkürler! Bildirdiğin mesaj kelime listesine ve testlere eklenecek.
+        **Göndermeden önce** mesajda adın, telefon numaran, e-posta adresin gibi kişisel bilgiler kalmadığından emin ol.
+        (Uygulamadan bildirirsen bunlar otomatik silinir.)
+  - type: textarea
+    id: mesaj
+    attributes:
+      label: Mesaj metni
+      description: SMS'i olduğu gibi yapıştır.
+    validations:
+      required: true
+  - type: input
+    id: gonderen
+    attributes:
+      label: Gönderen türü (isteğe bağlı)
+      description: Örn. 0850'li numara, yabancı numara, isimli başlık. Numaranın kendisini yazmana gerek yok.

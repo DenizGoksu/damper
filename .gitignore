@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+# iOS (proje dosyası project.yml'den üretilir)
+ios/build/
+ios/Damper.xcodeproj/
+*.keystore
+*.jks
+arsiv/
+server/node_modules/
+server/.wrangler/

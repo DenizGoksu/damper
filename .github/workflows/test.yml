@@ -1,0 +1,10 @@
+# Her değişiklikte filtre testleri çalışır.
+# Kelime listesine yapılan bir ekleme normal bir mesajı engellerse burada yakalanır.
+name: Testler
+on: [push, pull_request]
+jobs:
+  swift:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift test
