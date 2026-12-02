@@ -53,7 +53,7 @@ public final class RuleStore {
         set { defaults.set(newValue, forKey: "block0850") }
     }
 
-    /// Normal mesajları İşlemler / Promosyonlar klasörlerine ayır (varsayılan açık).
+    /// Normal mesajları İşlemler / Promosyon klasörlerine ayır (varsayılan açık).
     public var sortFolders: Bool {
         get { defaults.object(forKey: "sortFolders") as? Bool ?? true }
         set { defaults.set(newValue, forKey: "sortFolders") }

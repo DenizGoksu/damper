@@ -44,10 +44,10 @@ Yayından önce:
 Simülatörde SMS gelmediği için bunlar ancak telefonda denenebilir. Test SMS'lerini **rehberde kayıtlı olmayan** bir numaradan gönder (Apple rehberdeki kişilerin mesajlarını filtreye hiç göstermez).
 
 - [ ] Ayarlar › Uygulamalar › Mesajlar › Bilinmeyen ve Spam › SMS Filtreleme › Damper seçilebiliyor.
-- [ ] Bahis mesajı ("500 TL deneme bonusu! Giriş: ornekbet123.com") **Gereksiz**'e düşüyor, bildirim gelmiyor.
-- [ ] Sahte kargo ("Gönderiniz teslim edilemedi… turkiye.gov.tr-teslimat.com") **Gereksiz**'e düşüyor.
-- [ ] Normal kargo/banka mesajı **İşlemler**'e, mağaza reklamı **Promosyonlar**'a gidiyor; bildirimleri geliyor.
-- [ ] Kurallarım'a "bet" ekleyince, içinde "bet" geçen yeni mesaj Gereksiz'e gidiyor (filtre listeyi okuyabiliyor mu).
+- [ ] Bahis mesajı ("500 TL deneme bonusu! Giriş: ornekbet123.com") **İstenmeyen**'e düşüyor, bildirim gelmiyor.
+- [ ] Sahte kargo ("Gönderiniz teslim edilemedi… turkiye.gov.tr-teslimat.com") **İstenmeyen**'e düşüyor.
+- [ ] Normal kargo/banka mesajı **İşlemler**'e, mağaza reklamı **Promosyon**'a gidiyor; bildirimleri geliyor.
+- [ ] Kurallarım'a "bet" ekleyince, içinde "bet" geçen yeni mesaj İstenmeyen'e gidiyor (filtre listeyi okuyabiliyor mu).
 - [ ] Rehberdeki birinin mesajı hiç etkilenmiyor.
 
 ## 5. App Store Connect
@@ -57,7 +57,7 @@ Simülatörde SMS gelmediği için bunlar ancak telefonda denenebilir. Test SMS'
 **Mağaza sayfası** (metinler `docs/magaza.md` › App Store):
 - Alt başlık, tanıtım metni, açıklama, anahtar kelimeler.
 - Kategori: Utilities (Araçlar). İkincil: yok.
-- Ekran görüntüleri, 6,9 inç (1320×2868): `docs/appstore-gorseller/1-gereksiz.png` … `4-kurallar.png`. Apple küçük ekranlar için bunları kendisi küçültür.
+- Ekran görüntüleri, 6,9 inç (1320×2868): `docs/appstore-gorseller/1-istenmeyen.png` … `4-kurallar.png`. Apple küçük ekranlar için bunları kendisi küçültür.
   - Yeniden üretmek için: `python3 docs/appstore-gorseller/uret.py`
 - Destek URL'si: gizlilik politikası sayfası ya da iletişim sayfası.
 - Fiyat: Ücretsiz. Ülkeler: Türkiye (istersen tümü).
@@ -82,4 +82,4 @@ Simülatörde SMS gelmediği için bunlar ancak telefonda denenebilir. Test SMS'
 
 - Apple yalnızca rehberde kayıtlı olmayan göndericilerin mesajlarını filtreye gösterir; iMessage'lara filtre uygulanmaz.
 - Filtre bir mesajı yalnızca klasöre yönlendirebilir; silemez.
-- İşlemler/Promosyonlar klasörleri Mesajlar'da sol üstteki Filtreler menüsünde görünür.
+- İşlemler/Promosyon klasörleri Mesajlar'da sol üstteki Filtreler menüsünde görünür.

@@ -10,12 +10,12 @@
 **Anahtar kelimeler (100):** bahis,sms,spam,engelle,filtre,kumar,casino,bonus,mesaj,istenmeyen,dolandırıcılık,kargo,junk
 
 **Tanıtım metni (170):**
-Bahis ve dolandırıcılık SMS'leri sessizce Gereksiz klasörüne gider; kargo ve banka mesajların İşlemler'de toplanır. Ücretsiz, reklamsız, mesajların telefonundan çıkmaz.
+Bahis ve dolandırıcılık SMS'leri sessizce İstenmeyen klasörüne gider; kargo ve banka mesajların İşlemler'de toplanır. Ücretsiz, reklamsız, mesajların telefonundan çıkmaz.
 
 **Açıklama:**
 Her gün gelen "deneme bonusu", "freespin", "kargonuz teslim edilemedi", "HGS borcunuz var" mesajlarından kurtul.
 
-Damper, tanımadığın numaralardan gelen SMS'leri telefonunda kontrol eder. Bahis ve dolandırıcılık mesajlarını Mesajlar uygulamasındaki Gereksiz klasörüne taşır; onlar için bildirim gelmez. Normal mesajların her zamanki gibi gelir.
+Damper, tanımadığın numaralardan gelen SMS'leri telefonunda kontrol eder. Bahis ve dolandırıcılık mesajlarını Mesajlar uygulamasındaki İstenmeyen klasörüne taşır; onlar için bildirim gelmez. Normal mesajların her zamanki gibi gelir.
 
 NELERİ DURDURUR
 • Yasa dışı bahis ve kumar: deneme bonusu, freespin, casino, "hesabına 1000 TL tanımlandı"
@@ -28,10 +28,10 @@ AKILLI FİLTRE
 • İnternete çıkmaz, tek başına mesaj engellemez; şüpheyi kesinleştirir.
 
 SALDIRI MODU
-• SMS bombardımanına mı uğradın? Saldırı modunu aç ve süresini seç (1 ile 24 saat arası): tanımadığın numaralardan gelen her şey Gereksiz'e gider; doğrulama kodu, kargo ve banka mesajları yine gelir. Süre bitince kendiliğinden kapanır.
+• SMS bombardımanına mı uğradın? Saldırı modunu aç ve süresini seç (1 ile 24 saat arası): tanımadığın numaralardan gelen her şey İstenmeyen'e gider; doğrulama kodu, kargo ve banka mesajları yine gelir. Süre bitince kendiliğinden kapanır.
 
 DÜZENLİ GELEN KUTUSU
-• Kargo, banka, doğrulama kodu ve fatura mesajları İşlemler klasörüne, mağaza reklamları Promosyonlar'a ayrılır. İstersen kapatırsın.
+• Kargo, banka, doğrulama kodu ve fatura mesajları İşlemler klasörüne, mağaza reklamları Promosyon'a ayrılır. İstersen kapatırsın.
 • Normal reklamlar engellenmez, sadece kenara ayrılır.
 
 KENDİ KELİMELERİN

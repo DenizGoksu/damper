@@ -3,7 +3,7 @@
 Bahis ve kumar SMS'lerini engelleyen ücretsiz, reklamsız, açık kaynak iPhone uygulaması.
 
 - **Telefonda çalışır.** Mesajların hiçbir sunucuya gönderilmez.
-- **Silmez, ayırır.** Engellenen mesajlar "Gereksiz" kutusuna gider; istersen geri alırsın.
+- **Silmez, ayırır.** Engellenen mesajlar "İstenmeyen" kutusuna gider; istersen geri alırsın.
 - **Normal mesajlara dokunmaz.** Kargo, banka şifresi, alışveriş bildirimleri özellikle korunur.
 - **Toplulukla güncellenir.** Yeni bir bahis mesajı mı geldi? Bildir, listeye ekleyelim.
 

@@ -3,7 +3,7 @@ import Foundation
 /// Bir SMS'in iPhone'da Mesajlar uygulamasında nereye gideceği.
 /// Hem mesaj filtresi eklentisi hem uygulamadaki "Dene" ekranı bunu kullanır; ikisi hep aynı kararı verir.
 public enum MessageDestination: Equatable {
-    /// Filtreler › Gereksiz (bildirim gelmez)
+    /// Filtreler › İstenmeyen (bildirim gelmez)
     case junk
     case transactions(TransactionKind)
     case promotions
@@ -14,10 +14,10 @@ public enum MessageDestination: Equatable {
 public struct MessageRouter {
     public let filter: SpamFilter
     public let kinds: MessageKindClassifier?
-    /// İşlemler / Promosyonlar klasörlerine ayır. Kapalıyken spam olmayan her şey gelen kutusuna gider.
+    /// İşlemler / Promosyon klasörlerine ayır. Kapalıyken spam olmayan her şey gelen kutusuna gider.
     public let sortFolders: Bool
     /// Saldırı modu: spam bombardımanında, "hep geçir" listesi ve kod/kargo/banka gibi işlem mesajları
-    /// dışındaki her şey Gereksiz'e gider.
+    /// dışındaki her şey İstenmeyen'e gider.
     public let attackMode: Bool
 
     public init(filter: SpamFilter, kinds: MessageKindClassifier?, sortFolders: Bool = true, attackMode: Bool = false) {

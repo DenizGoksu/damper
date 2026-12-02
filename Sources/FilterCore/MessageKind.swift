@@ -1,6 +1,6 @@
 import Foundation
 
-/// Spam olmayan bir mesajın türü: iOS'ta İşlemler / Promosyonlar klasörüne ayırmak için.
+/// Spam olmayan bir mesajın türü: iOS'ta İşlemler / Promosyon klasörüne ayırmak için.
 public enum MessageKind: Equatable {
     /// Ayrılmaz, normal gelen kutusunda kalır (ör. tanımadığın birinin kişisel mesajı).
     case none
@@ -54,7 +54,7 @@ public struct MessageKindClassifier {
         let view = SpamFilter.View(Normalizer.normalize(text).plain)
         func any(_ terms: Terms) -> Bool { terms.contains { SpamFilter.matches($0.0, $0.1, view) } }
         let group = groups.first { any($0.1) }?.0
-        // Kod ve giriş uyarıları kaçırılmasın: içinde "kazan" geçse bile asla Promosyonlar'a gitmez.
+        // Kod ve giriş uyarıları kaçırılmasın: içinde "kazan" geçse bile asla Promosyon'a gitmez.
         if any(security) { return .transaction(group ?? .others) }
         if any(promotion) { return .promotion }
         if let group { return .transaction(group) }

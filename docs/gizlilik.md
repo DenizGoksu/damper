@@ -2,7 +2,7 @@
 
 Son güncelleme: 2 Aralık 2026
 
-Damper; bahis, kumar ve dolandırıcılık içerikli SMS'leri tanıyıp Mesajlar uygulamasındaki Gereksiz klasörüne ayıran ücretsiz bir iPhone uygulamasıdır. Kaynak kodu herkese açıktır: https://github.com/DenizGoksu/damper
+Damper; bahis, kumar ve dolandırıcılık içerikli SMS'leri tanıyıp Mesajlar uygulamasındaki İstenmeyen klasörüne ayıran ücretsiz bir iPhone uygulamasıdır. Kaynak kodu herkese açıktır: https://github.com/DenizGoksu/damper
 
 ## Kısaca
 
@@ -11,7 +11,7 @@ Damper; bahis, kumar ve dolandırıcılık içerikli SMS'leri tanıyıp Mesajlar
 ## Mesajların
 
 - Apple, yalnızca rehberinde kayıtlı olmayan göndericilerden gelen SMS'leri filtreye gösterir. Rehberindeki kişilerin mesajlarını Damper hiç görmez.
-- Mesaj filtresinin internet erişimi yoktur; Apple buna izin vermez. Filtre bir mesajı yalnızca Mesajlar uygulamasındaki bir klasöre (Gereksiz, İşlemler, Promosyonlar) yönlendirir. Mesajı silmez, saklamaz, kopyalamaz.
+- Mesaj filtresinin internet erişimi yoktur; Apple buna izin vermez. Filtre bir mesajı yalnızca Mesajlar uygulamasındaki bir klasöre (İstenmeyen, İşlemler, Promosyon) yönlendirir. Mesajı silmez, saklamaz, kopyalamaz.
 - Akıllı filtre telefonda çalışan küçük bir modeldir. Mesajları bir sunucuya ya da yapay zekâ servisine göndermez.
 - Kendi eklediğin kelimeler, göndericiler ve ayarların yalnızca telefonunda durur.
 

@@ -50,11 +50,11 @@ def shot(src, title, accent, sub, name):
     c.save(f"{OUT}/{name}.png")
 
 
-shot("ekran1.png", "Bahis ve dolandırıcılık SMS'leri sessizce Gereksiz'e.", {"Gereksiz'e."},
-     "Kargon, bankan ve tanıdıkların her zamanki gibi gelir.", "1-gereksiz")
+shot("ekran1.png", "Bahis ve dolandırıcılık SMS'leri sessizce İstenmeyen'e.", {"İstenmeyen'e."},
+     "Kargon, bankan ve tanıdıkların her zamanki gibi gelir.", "1-istenmeyen")
 shot("ekran2.png", "Yeni bahis siteleri de takılır.", {"takılır."},
      "Kurallar ve telefonda çalışan akıllı filtre birlikte karar verir.", "2-bahis")
 shot("ekran3.png", "Sahte kargo linkini fark eder.", {"fark", "eder."},
      "Mesaj gerçeğinin birebir kopyası olsa bile.", "3-dolandiricilik")
 shot("ekran4.png", "Kurallar senin elinde.", {"senin", "elinde."},
-     "Kendi kelimelerin, 0850 ve yurt dışı numaraları. İnternete çıkmaz.", "4-kurallar")
+     "Kendi kelimelerin, 0850 ve yurt dışı numaraları. Mesajların telefonundan çıkmaz.", "4-kurallar")

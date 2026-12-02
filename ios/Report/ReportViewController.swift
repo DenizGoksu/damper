@@ -3,7 +3,7 @@ import IdentityLookupUI
 import SwiftUI
 import FilterCore
 
-/// Mesajlar'da tanımadığın bir numaranın mesajında "Gereksiz olarak bildir" / "Gereksiz değil" deyince açılan ekran.
+/// Mesajlar'da tanımadığın bir numaranın mesajında "İstenmeyen olarak bildir" / "İstenmeyen değil" deyince açılan ekran.
 /// Kullanıcı göndereni ya da mesajdan çıkan kelimeleri kendi listesine tek dokunuşla ekler.
 /// Hiçbir şey internete gönderilmez; listeler uygulamayla ortak klasöre (App Group) yazılır.
 final class ReportViewController: ILClassificationUIExtensionViewController {
@@ -111,8 +111,8 @@ struct ReportScreen: View {
 
                 Text("Bu mesaj ne?").font(.headline).foregroundStyle(C.text)
                 HStack(spacing: 10) {
-                    choice("Gereksiz", selected: state.isJunk == true, color: C.coral) { state.isJunk = true; setReady(true) }
-                    choice("Gereksiz değil", selected: state.isJunk == false, color: C.amber) { state.isJunk = false; setReady(true) }
+                    choice("İstenmeyen", selected: state.isJunk == true, color: C.coral) { state.isJunk = true; setReady(true) }
+                    choice("İstenmeyen değil", selected: state.isJunk == false, color: C.amber) { state.isJunk = false; setReady(true) }
                 }
 
                 if state.isJunk == true { junkOptions }

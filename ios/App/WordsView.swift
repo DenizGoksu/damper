@@ -38,7 +38,7 @@ struct WordsView: View {
                 Section {
                     Toggle("Yurt dışı numaralarını durdur", isOn: $model.blockForeign)
                 } footer: {
-                    Text("+90 dışındaki numaralardan gelen SMS'leri Gereksiz'e atarım. Yurt dışından mesaj bekliyorsan numarayı Hep geçir'e ekle.")
+                    Text("+90 dışındaki numaralardan gelen SMS'leri İstenmeyen'e atarım. Yurt dışından mesaj bekliyorsan numarayı Hep geçir'e ekle.")
                         .foregroundStyle(Theme.muted)
                 }
                 .listRowBackground(Theme.card)

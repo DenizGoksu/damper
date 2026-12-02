@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Spam olmayan mesajları iOS'un İşlemler / Promosyonlar klasörlerine ayırmak için. Önce 'guvenlik' (kod, giriş uyarısı) bakılır: bunlar asla Promosyonlar'a gitmez. Sonra 'promosyon', sonra 'islem' türleri sırayla. '=' ile başlayan kelime tam kelime, diğerleri kelimenin başı olarak aranır. Marka adı eklenmez.",
+  "_aciklama": "Spam olmayan mesajları iOS'un İşlemler / Promosyon klasörlerine ayırmak için. Önce 'guvenlik' (kod, giriş uyarısı) bakılır: bunlar asla Promosyon'a gitmez. Sonra 'promosyon', sonra 'islem' türleri sırayla. '=' ile başlayan kelime tam kelime, diğerleri kelimenin başı olarak aranır. Marka adı eklenmez.",
   "guvenlik": ["doğrulama kodu", "onay kodu", "giriş kodu", "güvenlik kodu", "tek kullanımlık", "tek seferlik", "şifreniz ile giriş", "cihazdan giriş", "siz değilseniz", "kimseyle paylaşmayınız"],
   "promosyon": ["indirim", "kampanya", "fırsat", "kupon", "kazan", "hediye", "çarkı", "salla", "son gün", "kaçırma", "=ret", "varan", "başvurun", "özel", "puan kazan", "ücretsiz kargo", "=sepetindeki", "sepetinizdeki"],
   "islem": [

@@ -90,15 +90,15 @@ struct StatusView: View {
         VStack(alignment: .leading, spacing: 12) {
             Eyebrow(text: "Mesajlar'da nereye gider?")
             NightCard(padding: 18) {
-                FolderRow(icon: "trash", color: Theme.coral, title: "Gereksiz",
+                FolderRow(icon: "trash", color: Theme.coral, title: "İstenmeyen",
                           detail: "Bahis, dolandırıcılık, sahte kredi ve iş teklifleri. Bildirim gelmez.")
                 Divider().overlay(Theme.line)
                 FolderRow(icon: "shippingbox", color: Theme.amber, title: "İşlemler",
                           detail: "Kargo, banka, doğrulama kodu, fatura, randevu.", dimmed: !model.sortFolders)
                 Divider().overlay(Theme.line)
-                FolderRow(icon: "megaphone", color: Theme.muted, title: "Promosyonlar",
+                FolderRow(icon: "megaphone", color: Theme.muted, title: "Promosyon",
                           detail: "Mağaza ve operatör reklamları. Engellenmez, kenara ayrılır.", dimmed: !model.sortFolders)
-                Toggle("İşlemler ve Promosyonlar'a ayır", isOn: $model.sortFolders)
+                Toggle("İşlemler ve Promosyon'a ayır", isOn: $model.sortFolders)
                     .tint(Theme.amber)
                     .font(.subheadline.weight(.semibold))
                 Text(model.sortFolders
@@ -133,7 +133,7 @@ struct StatusView: View {
                 Promise(icon: "person.crop.circle.badge.checkmark",
                         text: "Rehberindeki kişilerin mesajlarına hiç bakmam.")
                 Promise(icon: "tray.full",
-                        text: "Kapakta kalan mesajı silmem. Mesajlar uygulamasında Filtreler › Gereksiz klasöründe durur.")
+                        text: "Kapakta kalan mesajı silmem. Mesajlar uygulamasında Filtreler › İstenmeyen klasöründe durur.")
                 Promise(icon: "shippingbox",
                         text: "Kargo, banka şifresi ve alışveriş bildirimleri her zaman geçer.")
                 Promise(icon: "lock",
@@ -292,7 +292,7 @@ private struct InfoLine: View {
     }
 }
 
-/// SMS bombardımanında tek dokunuşla: belli bir süre tanımadığın numaralardan gelen her şey Gereksiz'e,
+/// SMS bombardımanında tek dokunuşla: belli bir süre tanımadığın numaralardan gelen her şey İstenmeyen'e,
 /// doğrulama kodu, kargo ve banka mesajları yine geçer. Süre dolunca kendiliğinden kapanır.
 private struct AttackModeCard: View {
     @EnvironmentObject private var model: AppModel
@@ -329,12 +329,12 @@ private struct AttackModeCard: View {
                                 .foregroundStyle(Theme.muted)
                         }
                     }
-                    Text("Tanımadığın numaralardan gelen her SMS Gereksiz'e gidiyor. Doğrulama kodu, kargo ve banka mesajları ile Hep geçir listen yine geçer.")
+                    Text("Tanımadığın numaralardan gelen her SMS İstenmeyen'e gidiyor. Doğrulama kodu, kargo ve banka mesajları ile Hep geçir listen yine geçer.")
                         .font(.subheadline)
                         .foregroundStyle(Theme.muted)
                         .fixedSize(horizontal: false, vertical: true)
                 } else {
-                    Text("SMS bombardımanı mı var? Açınca, seçtiğin süre boyunca tanımadığın numaralardan gelen her şeyi Gereksiz'e atarım. Doğrulama kodu, kargo ve banka mesajları yine gelir. Süre bitince kendiliğimden kapanırım.")
+                    Text("SMS bombardımanı mı var? Açınca, seçtiğin süre boyunca tanımadığın numaralardan gelen her şeyi İstenmeyen'e atarım. Doğrulama kodu, kargo ve banka mesajları yine gelir. Süre bitince kendiliğimden kapanırım.")
                         .font(.subheadline)
                         .foregroundStyle(Theme.muted)
                         .fixedSize(horizontal: false, vertical: true)

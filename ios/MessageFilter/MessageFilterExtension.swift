@@ -34,7 +34,7 @@ extension MessageFilterExtension: ILMessageFilterQueryHandling, ILMessageFilterC
         guard let body, !body.isEmpty else { return (.none, .none) }
         // Kullanıcı kelimelerindeki değişiklikler hemen yansısın diye her mesajda yeniden kurulur (çok hızlı).
         guard let router = try? MessageRouter(store: RuleStore()) else { return (.none, .none) }
-        // .junk: "Gereksiz" klasörüne gider, silinmez. .none: mesaj normal gelir.
+        // .junk: "İstenmeyen" klasörüne gider, silinmez. .none: mesaj normal gelir.
         switch router.route(body, sender: sender).0 {
         case .junk: return (.junk, .none)
         case .inbox: return (.none, .none)

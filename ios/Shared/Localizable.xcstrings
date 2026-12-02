@@ -82,12 +82,12 @@
         }
       }
     },
-    "%@ mesajı. Mesajlar'da Filtreler › İşlemler'de durur, bildirimi gelir.": {
+    "%@ mesajı. Mesajlar'da Filtreler › İşlemler › %@ klasöründe durur, bildirimi gelir.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ message. Sits in Messages under Filters › Transactions; you still get a notification."
+            "value": "%@ message. Sits in Messages under Filters › Transactions › %@; you still get a notification."
           }
         }
       }
@@ -168,7 +168,7 @@
         }
       }
     },
-    "+90 dışındaki numaralardan gelen SMS'leri Gereksiz'e atarım. Yurt dışından mesaj bekliyorsan numarayı Hep geçir'e ekle.": {
+    "+90 dışındaki numaralardan gelen SMS'leri İstenmeyen'e atarım. Yurt dışından mesaj bekliyorsan numarayı Hep geçir'e ekle.": {
       "localizations": {
         "en": {
           "stringUnit": {
@@ -224,6 +224,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Smart filter: %@"
+          }
+        }
+      }
+    },
+    "Anımsatıcılar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminders"
           }
         }
       }
@@ -378,7 +388,7 @@
         }
       }
     },
-    "Bir süreliğine tanımadığın numaralardan gelen her şeyi Gereksiz'e atarım. Doğrulama kodu, kargo ve banka mesajları yine gelir. Süre bitince kendiliğimden normale dönerim.": {
+    "Bir süreliğine tanımadığın numaralardan gelen her şeyi İstenmeyen'e atarım. Doğrulama kodu, kargo ve banka mesajları yine gelir. Süre bitince kendiliğimden normale dönerim.": {
       "localizations": {
         "en": {
           "stringUnit": {
@@ -538,6 +548,16 @@
         }
       }
     },
+    "Diğerleri": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Others"
+          }
+        }
+      }
+    },
     "Dolandırıcılık şüphesi": {
       "localizations": {
         "en": {
@@ -578,32 +598,22 @@
         }
       }
     },
+    "Finans": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finance"
+          }
+        }
+      }
+    },
     "Gelen kutuna normal şekilde düşer.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Lands in your inbox as usual."
-          }
-        }
-      }
-    },
-    "Gereksiz": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Junk"
-          }
-        }
-      }
-    },
-    "Gereksiz değil": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not junk"
           }
         }
       }
@@ -698,6 +708,16 @@
         }
       }
     },
+    "Kamu Hizmetleri": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Public Services"
+          }
+        }
+      }
+    },
     "Kapak kapalı.": {
       "localizations": {
         "en": {
@@ -718,7 +738,7 @@
         }
       }
     },
-    "Kapakta kalan mesajı silmem. Mesajlar uygulamasında Filtreler › Gereksiz klasöründe durur.": {
+    "Kapakta kalan mesajı silmem. Mesajlar uygulamasında Filtreler › İstenmeyen klasöründe durur.": {
       "localizations": {
         "en": {
           "stringUnit": {
@@ -1058,7 +1078,7 @@
         }
       }
     },
-    "Mesajlar'da Filtreler › Gereksiz klasörüne gider, bildirim gelmez.": {
+    "Mesajlar'da Filtreler › İstenmeyen klasörüne gider, bildirim gelmez.": {
       "localizations": {
         "en": {
           "stringUnit": {
@@ -1148,7 +1168,7 @@
         }
       }
     },
-    "Normal bir reklam. Engellenmez; Mesajlar'da Filtreler › Promosyonlar'a ayrılır.": {
+    "Normal bir reklam. Engellenmez; Mesajlar'da Filtreler › Promosyon'a ayrılır.": {
       "localizations": {
         "en": {
           "stringUnit": {
@@ -1198,7 +1218,7 @@
         }
       }
     },
-    "Promosyonlar": {
+    "Promosyon": {
       "localizations": {
         "en": {
           "stringUnit": {
@@ -1208,7 +1228,7 @@
         }
       }
     },
-    "Promosyonlar'a gider.": {
+    "Promosyon'a gider.": {
       "localizations": {
         "en": {
           "stringUnit": {
@@ -1278,7 +1298,7 @@
         }
       }
     },
-    "SMS bombardımanı mı var? Açınca, seçtiğin süre boyunca tanımadığın numaralardan gelen her şeyi Gereksiz'e atarım. Doğrulama kodu, kargo ve banka mesajları yine gelir. Süre bitince kendiliğimden kapanırım.": {
+    "SMS bombardımanı mı var? Açınca, seçtiğin süre boyunca tanımadığın numaralardan gelen her şeyi İstenmeyen'e atarım. Doğrulama kodu, kargo ve banka mesajları yine gelir. Süre bitince kendiliğimden kapanırım.": {
       "localizations": {
         "en": {
           "stringUnit": {
@@ -1378,6 +1398,16 @@
         }
       }
     },
+    "Siparişler": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orders"
+          }
+        }
+      }
+    },
     "Son güncelleme": {
       "localizations": {
         "en": {
@@ -1458,22 +1488,22 @@
         }
       }
     },
-    "Tanımadığın numaralardan gelen her SMS Gereksiz'e gidiyor. Doğrulama kodu, kargo ve banka mesajları ile Hep geçir listen yine geçer.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Every SMS from unknown numbers goes to Junk. Verification codes, delivery and bank messages, and your Always allow list still get through."
-          }
-        }
-      }
-    },
     "Tanımadığın numaralardan gelen her SMS önce bana uğrar. Kurallarım ve akıllı filtrem birlikte karar verir; kargon, bankan ve tanıdıkların her zamanki gibi geçer.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Every SMS from numbers you don't know stops by me first. My rules and smart filter decide together; your deliveries, bank and people you know get through as usual."
+          }
+        }
+      }
+    },
+    "Tanımadığın numaralardan gelen her SMS İstenmeyen'e gidiyor. Doğrulama kodu, kargo ve banka mesajları ile Hep geçir listen yine geçer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every SMS from unknown numbers goes to Junk. Verification codes, delivery and bank messages, and your Always allow list still get through."
           }
         }
       }
@@ -1778,6 +1808,26 @@
         }
       }
     },
+    "İstenmeyen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Junk"
+          }
+        }
+      }
+    },
+    "İstenmeyen değil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not junk"
+          }
+        }
+      }
+    },
     "İçinde": {
       "localizations": {
         "en": {
@@ -1808,7 +1858,7 @@
         }
       }
     },
-    "İşlemler ve Promosyonlar'a ayır": {
+    "İşlemler ve Promosyon'a ayır": {
       "localizations": {
         "en": {
           "stringUnit": {

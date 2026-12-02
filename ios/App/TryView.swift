@@ -109,16 +109,16 @@ private struct ResultSection: View {
         switch destination {
         case .junk: return String(localized: "Kapakta kalır.")
         case .transactions: return String(localized: "İşlemler'e gider.")
-        case .promotions: return String(localized: "Promosyonlar'a gider.")
+        case .promotions: return String(localized: "Promosyon'a gider.")
         case .inbox: return String(localized: "Geçebilir.")
         }
     }
 
     private var detail: String {
         switch destination {
-        case .junk: return String(localized: "Mesajlar'da Filtreler › Gereksiz klasörüne gider, bildirim gelmez.")
-        case .transactions(let k): return String(localized: "\(loc(k.label)) mesajı. Mesajlar'da Filtreler › İşlemler'de durur, bildirimi gelir.")
-        case .promotions: return String(localized: "Normal bir reklam. Engellenmez; Mesajlar'da Filtreler › Promosyonlar'a ayrılır.")
+        case .junk: return String(localized: "Mesajlar'da Filtreler › İstenmeyen klasörüne gider, bildirim gelmez.")
+        case .transactions(let k): return String(localized: "\(loc(k.label)) mesajı. Mesajlar'da Filtreler › İşlemler › \(k.folderName) klasöründe durur, bildirimi gelir.")
+        case .promotions: return String(localized: "Normal bir reklam. Engellenmez; Mesajlar'da Filtreler › Promosyon'a ayrılır.")
         case .inbox: return String(localized: "Gelen kutuna normal şekilde düşer.")
         }
     }
@@ -230,4 +230,19 @@ func friendlyReason(_ raw: String) -> String? {
         if what == "normal numaradan" { return String(localized: "\(brand) adına normal numaradan") }
     }
     return r.prefix(1).uppercased() + r.dropFirst()
+}
+
+extension TransactionKind {
+    /// Mesajlar uygulamasında İşlemler'in altındaki klasörün adı (iPhone'daki adıyla birebir).
+    var folderName: String {
+        switch self {
+        case .orders: return String(localized: "Siparişler")
+        case .finance: return String(localized: "Finans")
+        case .reminders: return String(localized: "Anımsatıcılar")
+        case .health: return String(localized: "Sağlık")
+        case .publicServices: return String(localized: "Kamu Hizmetleri")
+        case .carrier: return String(localized: "Operatör")
+        case .others: return String(localized: "Diğerleri")
+        }
+    }
 }
