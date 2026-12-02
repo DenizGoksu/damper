@@ -28,7 +28,7 @@ App Store herkese açık bir URL ister. Metin: `docs/gizlilik.md`, adresi: https
 ## 3. Xcode ve TestFlight
 
 - `ios/project.yml` içinde `DEVELOPMENT_TEAM` alanına takım kimliğini yaz, `cd ios && xcodegen`.
-- Üç paket kimliği otomatik imzalamayla oluşur: `com.denizgoksu.damper`, `.MessageFilter`, `.Report`.
+- Paket kimlikleri otomatik imzalamayla oluşur: `com.denizgoksu.damper` ve `.MessageFilter`. (`.Report` eklentisi 1.0'da yok: Apple bir SMS bildirim numarası zorunlu tutuyor; Damper bildirilen mesajı hiçbir yere göndermediği için çıkarıldı.)
 - App Group: `group.com.denizgoksu.damper` (üç hedefte de açık). Xcode "Automatically manage signing" ile kendisi kaydeder.
 - Product › Archive › Distribute App › App Store Connect › Upload. Yükleme sonrası TestFlight'ta 10–30 dk içinde görünür.
 - Her yeni yüklemede `ios/project.yml` içindeki `CURRENT_PROJECT_VERSION` bir artmalı.
@@ -48,8 +48,6 @@ Simülatörde SMS gelmediği için bunlar ancak telefonda denenebilir. Test SMS'
 - [ ] Sahte kargo ("Gönderiniz teslim edilemedi… turkiye.gov.tr-teslimat.com") **Gereksiz**'e düşüyor.
 - [ ] Normal kargo/banka mesajı **İşlemler**'e, mağaza reklamı **Promosyonlar**'a gidiyor; bildirimleri geliyor.
 - [ ] Kurallarım'a "bet" ekleyince, içinde "bet" geçen yeni mesaj Gereksiz'e gidiyor (filtre listeyi okuyabiliyor mu).
-- [ ] Gereksiz'deki bir mesajda **Gereksiz olarak bildir** / Gereksiz'deki olmayan bir mesajda bildir: Damper ekranı açılıyor.
-- [ ] O ekranda seçilen gönderen/kelime, uygulamaya dönünce Kurallarım'da görünüyor. **Belirsiz:** Apple bu eklentinin ortak klasöre yazmasına izin vermeyebilir; yazamıyorsa ekrandaki metni "Kurallarım'a eklenir" yerine buna göre değiştir.
 - [ ] Rehberdeki birinin mesajı hiç etkilenmiyor.
 
 ## 5. App Store Connect
@@ -76,7 +74,7 @@ Simülatörde SMS gelmediği için bunlar ancak telefonda denenebilir. Test SMS'
 
 > Damper is an SMS filter for users in Turkey. It sorts SMS from unknown senders using Apple's Message Filter extension (ILMessageFilterExtension): illegal gambling ads and fraud messages go to Junk; legitimate transactional messages (deliveries, banks, OTP codes) to Transactions; normal store ads to Promotions. Classification runs entirely on the device (keyword rules plus a small bundled model); the filter extension has no network access. The app's only network request is downloading the public keyword list (rules.json) from the app's open-source GitHub repository at most once a day; nothing is uploaded. No account, ads, analytics or in-app purchases.
 >
-> How to test: Settings › Apps › Messages › Unknown & Spam › SMS Filtering › Damper. Because test SMS are hard to send to a review device, the app's "Dene" (Try) tab runs the exact same classifier: paste e.g. "500 TL deneme bonusu hesabinda! Giris: ornekbet123.com" to see it routed to Junk, or "Yurtici Kargo: 123456789012 numarali gonderiniz dagitima cikti." to see it routed to Transactions. The app also includes an SMS reporting extension (ILClassificationUIExtension) that appears when the user reports a message as junk/not junk in Messages; it only lets the user add the sender or words to their own local block/allow list. Nothing is sent off the device.
+> How to test: Settings › Apps › Messages › Unknown & Spam › SMS Filtering › Damper. Because test SMS are hard to send to a review device, the app's "Dene" (Try) tab runs the exact same classifier: paste e.g. "500 TL deneme bonusu hesabinda! Giris: ornekbet123.com" to see it routed to Junk, or "Yurtici Kargo: 123456789012 numarali gonderiniz dagitima cikti." to see it routed to Transactions.
 
 **Demo hesabı:** gerekmiyor (giriş yok).
 

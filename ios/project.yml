@@ -21,7 +21,7 @@ settings:
     TARGETED_DEVICE_FAMILY: "1"
     CODE_SIGN_STYLE: Automatic
     # Kendi Apple ID'nle denemek için Xcode'da Signing & Capabilities > Team seç.
-    DEVELOPMENT_TEAM: ""
+    DEVELOPMENT_TEAM: J2Y83JDQS3
 
 targets:
   Damper:
@@ -32,7 +32,8 @@ targets:
       - package: Damper
         product: FilterCore
       - target: MessageFilter
-      - target: Report
+      # Report eklentisi 1.0'da yok: Apple bir SMS bildirim numarası zorunlu tutuyor, Damper ise
+      # bildirilen mesajı hiçbir yere göndermiyor. Geri eklemek için: - target: Report
     info:
       path: App/Info.plist
       properties:
@@ -100,6 +101,9 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         NSExtension:
           NSExtensionPointIdentifier: com.apple.identitylookup.classification-ui
+          # Apple bu sözlüğü zorunlu tutuyor. Bildirim adresi (SMS/ağ) bilerek boş:
+          # Damper bildirilen mesajı hiçbir yere göndermez, sadece kullanıcının kendi listesine ekler.
+          NSExtensionAttributes: {}
           NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ReportViewController
     entitlements:
       path: Report/Report.entitlements

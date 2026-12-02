@@ -38,7 +38,6 @@ KENDİ KELİMELERİN
 • "bet" gibi bir kelimeyi önceden ekle; içinde geçen SMS'ler sana düşmez.
 • Kelimenin başı, tam kelime ya da içinde geçen olarak eşleşmesini seç.
 • Kelime normal mesajları da yakalayacaksa uyarırım: "bet" eklersen "Betül" de yakalanır.
-• Mesajlar uygulamasından bildir: kaçan ya da yanlış ayrılan mesajda "Gereksiz olarak bildir" de; göndereni ya da mesajdaki site adresini tek dokunuşla listene ekle.
 • Yurt dışı numaralarından gelen SMS'leri durdurma anahtarı.
 • Listeni yedekle, başka telefona taşı ya da arkadaşınla paylaş.
 
@@ -86,7 +85,6 @@ YOUR OWN RULES
 • Add words, senders or numbers to always block or always allow.
 • Choose whether a word matches at the start, as a whole word, or anywhere.
 • Damper warns you if a word would also catch normal messages.
-• Report from Messages: on a missed or misfiled text, choose "Report Junk" and add the sender or site address to your list in one tap.
 • Switches for foreign numbers and 0850 numbers.
 • Back up your list or share it with a friend.
 

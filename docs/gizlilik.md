@@ -13,7 +13,6 @@ Damper; bahis, kumar ve dolandırıcılık içerikli SMS'leri tanıyıp Mesajlar
 - Apple, yalnızca rehberinde kayıtlı olmayan göndericilerden gelen SMS'leri filtreye gösterir. Rehberindeki kişilerin mesajlarını Damper hiç görmez.
 - Mesaj filtresinin internet erişimi yoktur; Apple buna izin vermez. Filtre bir mesajı yalnızca Mesajlar uygulamasındaki bir klasöre (Gereksiz, İşlemler, Promosyonlar) yönlendirir. Mesajı silmez, saklamaz, kopyalamaz.
 - Akıllı filtre telefonda çalışan küçük bir modeldir. Mesajları bir sunucuya ya da yapay zekâ servisine göndermez.
-- Mesajlar uygulamasında "Gereksiz olarak bildir" dediğinde açılan Damper ekranı, seçtiğin gönderici ya da kelimeleri yalnızca telefonundaki kendi listene ekler. Hiçbir şey internete gönderilmez.
 - Kendi eklediğin kelimeler, göndericiler ve ayarların yalnızca telefonunda durur.
 
 ## İnternet bağlantısı
