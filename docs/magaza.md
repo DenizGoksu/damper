@@ -7,7 +7,8 @@
 **Ad (30):** Damper: SMS Filtresi
 **Alt başlık (30):** Bahis ve dolandırıcılık engeli
 **Kategori:** Utilities (Araçlar) · **Fiyat:** Ücretsiz
-**Anahtar kelimeler (100):** bahis,sms,spam,engelle,filtre,kumar,casino,bonus,mesaj,istenmeyen,dolandırıcılık,kargo,junk
+**Anahtar kelimeler (100):** kumar,casino,bonus,freespin,spam,engelle,engelleyici,istenmeyen,sahte,kargo,mesaj,junk,bet,kredi
+> Addaki (Damper, SMS, Filtresi) ve alt başlıktaki kelimeler zaten aranır; burada tekrar edilmez.
 
 **Tanıtım metni (170):**
 Bahis ve dolandırıcılık SMS'leri sessizce İstenmeyen klasörüne gider; kargo ve banka mesajların İşlemler'de toplanır. Ücretsiz, reklamsız, mesajların telefonundan çıkmaz.
