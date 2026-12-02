@@ -1,0 +1,9 @@
+title: Damper
+description: Bahis ve dolandırıcılık SMS'lerini telefonda süzen ücretsiz, açık kaynak iPhone uygulaması
+lang: tr
+# Sadece herkese yönelik sayfalar yayınlanır; geliştirme notları ve görsel üreticiler dışarıda.
+exclude:
+  - appstore-yayin.md
+  - magaza.md
+  - appstore-gorseller/uret.py
+  - appstore-gorseller/kaynak
