@@ -17,7 +17,7 @@ settings:
     SWIFT_EMIT_LOC_STRINGS: "YES"
     LOCALIZATION_PREFERS_STRING_CATALOGS: "YES"
     MARKETING_VERSION: "1.0.0"
-    CURRENT_PROJECT_VERSION: "2"
+    CURRENT_PROJECT_VERSION: "3"
     TARGETED_DEVICE_FAMILY: "1"
     CODE_SIGN_STYLE: Automatic
     # Kendi Apple ID'nle denemek için Xcode'da Signing & Capabilities > Team seç.
@@ -54,6 +54,7 @@ targets:
         com.apple.security.application-groups: [group.com.denizgoksu.damper]
     settings:
       base:
+        TARGETED_DEVICE_FAMILY: "1"  # sadece iPhone (XcodeGen hedefte varsayılan 1,2 yazıyor)
         PRODUCT_BUNDLE_IDENTIFIER: com.denizgoksu.damper
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
@@ -81,6 +82,7 @@ targets:
         com.apple.security.application-groups: [group.com.denizgoksu.damper]
     settings:
       base:
+        TARGETED_DEVICE_FAMILY: "1"  # sadece iPhone (XcodeGen hedefte varsayılan 1,2 yazıyor)
         PRODUCT_BUNDLE_IDENTIFIER: com.denizgoksu.damper.MessageFilter
 
   # Mesajlar'da "Gereksiz olarak bildir" / "Gereksiz değil" deyince açılan ekran
@@ -111,4 +113,5 @@ targets:
         com.apple.security.application-groups: [group.com.denizgoksu.damper]
     settings:
       base:
+        TARGETED_DEVICE_FAMILY: "1"  # sadece iPhone (XcodeGen hedefte varsayılan 1,2 yazıyor)
         PRODUCT_BUNDLE_IDENTIFIER: com.denizgoksu.damper.Report
