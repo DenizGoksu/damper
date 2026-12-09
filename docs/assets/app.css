@@ -1,0 +1,56 @@
+/* Damper destek sayfaları: uygulamanın "Gece Nöbeti" renkleri. */
+:root {
+  --bg: #0B1424; --surface: #111C30; --line: #1F2B42; --fg: #EDF1F7; --muted: #A9B3C4;
+  --accent: #FFB020; --accentFg: #0B1424; --coral: #FF5A4F;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: Inter, system-ui, -apple-system, sans-serif; font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+a:hover { color: #FFD27A; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 28px; }
+
+.bar { position: sticky; top: 0; z-index: 5; background: rgba(11, 20, 36, .88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.bar-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 28px; }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--fg); text-decoration: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; }
+.brand:hover { color: var(--fg); }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; font-size: 15px; font-weight: 500; }
+.links a { color: var(--muted); text-decoration: none; }
+.links a:hover, .links a[aria-current="page"] { color: var(--fg); }
+.links a.store { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 12px; background: var(--accent); color: var(--accentFg); font-weight: 600; }
+.links a.store:hover { color: var(--accentFg); opacity: .9; }
+
+.doc { padding: 56px 0 24px; }
+.doc h1 { margin: 0 0 16px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(36px, 6vw, 56px); line-height: 1.05; letter-spacing: -.02em; }
+.doc h1 + p { font-size: 20px; color: var(--muted); }
+.doc h2 { margin: 48px 0 14px; padding-top: 28px; border-top: 1px solid var(--line); font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.2; }
+.doc p, .doc li { color: var(--fg); }
+.doc p { margin: 0 0 14px; }
+.doc strong { color: #FFFFFF; }
+.doc ul, .doc ol { padding-left: 22px; margin: 0 0 16px; }
+.doc li { margin: 6px 0; }
+.doc li::marker { color: var(--accent); }
+.doc code { background: var(--surface); padding: 2px 6px; border-radius: 6px; font-size: .9em; }
+
+.feedback { margin: 40px 0 48px; padding: 40px; border-radius: 24px; background: var(--surface); border: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; }
+.fb-text { flex: 999 1 360px; min-width: 0; }
+.feedback h2 { margin: 0 0 8px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 28px; line-height: 1.15; }
+.feedback p { margin: 0; color: var(--muted); }
+.fb-acts { flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px; }
+.fb-acts a { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 14px; border-radius: 12px; text-decoration: none; font-weight: 600; border: 1px solid var(--line); color: var(--fg); flex: 1; white-space: nowrap; font-size: 15px; }
+.fb-acts a:hover { border-color: var(--accent); color: var(--fg); }
+.fb-acts a.primary { background: var(--accent); color: var(--accentFg); border-color: var(--accent); }
+.fb-acts a.primary:hover { color: var(--accentFg); opacity: .9; }
+.two { display: flex; gap: 10px; }
+
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-bottom: 40px; font-size: 14px; color: var(--muted); }
+.foot a { color: var(--muted); }
+.foot a:hover { color: var(--fg); }
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .wrap, .bar-in { padding-left: 18px; padding-right: 18px; }
+  .links { gap: 14px; }
+  .feedback { padding: 26px; }
+  .fb-acts a { font-size: 14px; }
+}

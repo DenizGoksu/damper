@@ -1,6 +1,18 @@
 title: Damper
+app_name: Damper
 description: Bahis ve dolandırıcılık SMS'lerini telefonda süzen ücretsiz, açık kaynak iPhone uygulaması
+description_en: A free, open-source iPhone app that filters betting and scam texts on your phone
 lang: tr
+store: https://apps.apple.com/tr/app/id6841896082
+repo: DenizGoksu/damper
+email: muratdenizdemir.dev@gmail.com
+linkedin: https://www.linkedin.com/in/murat-deniz-demir-693181252
+fonts: https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap
+feedback_tr: "Kaçan bir spam, yanlışlıkla engellenen normal bir mesaj ya da uygulama için bir fikir: bana yaz. Geri bildirimin Damper'ı herkes için daha iyi yapıyor."
+feedback_en: "A spam text that slipped through, a normal message that got blocked, or an idea for the app: write to me. Your feedback makes Damper better for everyone."
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
 # Sadece herkese yönelik sayfalar yayınlanır; geliştirme notları ve görsel üreticiler dışarıda.
 exclude:
   - appstore-yayin.md

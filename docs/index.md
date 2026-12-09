@@ -19,10 +19,4 @@ Bahis, kumar ve dolandırıcılık SMS'lerini iPhone'unda sessizce **İstenmeyen
 
 **iMessage'lar da filtreleniyor mu?** Hayır, yalnızca SMS ve MMS. Bu Apple'ın kuralıdır.
 
-**Normal bir mesajım İstenmeyen'e düştü / bir spam kaçtı.** Damper'daki Kurallarım sekmesinden göndericiyi ya da bir kelimeyi "Hep geçir" veya "Hep durdur" listesine ekle. Bize de bildirirsen listeyi herkes için düzeltiriz.
-
-## Destek
-
-Soru, öneri ve hata bildirimi: [GitHub Issues](https://github.com/DenizGoksu/damper/issues) ya da [muratdenizdemir.dev@gmail.com](mailto:muratdenizdemir.dev@gmail.com)
-
-[Gizlilik Politikası](gizlilik) · [Privacy Policy (English)](privacy) · [Kaynak kodu](https://github.com/DenizGoksu/damper)
+**Normal bir mesajım İstenmeyen'e düştü / bir spam kaçtı.** Damper'daki Kurallarım sekmesinden göndericiyi ya da bir kelimeyi "Hep geçir" veya "Hep durdur" listesine ekle. Aşağıdaki adresten bize de bildirirsen listeyi herkes için düzeltiriz.
