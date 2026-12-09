@@ -23,6 +23,6 @@ Bahis, kumar ve dolandırıcılık SMS'lerini iPhone'unda sessizce **İstenmeyen
 
 ## Destek
 
-Soru, öneri ve hata bildirimi: [GitHub Issues](https://github.com/DenizGoksu/damper/issues)
+Soru, öneri ve hata bildirimi: [GitHub Issues](https://github.com/DenizGoksu/damper/issues) ya da [muratdenizdemir.dev@gmail.com](mailto:muratdenizdemir.dev@gmail.com)
 
 [Gizlilik Politikası](gizlilik) · [Privacy Policy (English)](privacy) · [Kaynak kodu](https://github.com/DenizGoksu/damper)

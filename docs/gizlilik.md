@@ -29,4 +29,4 @@ Damper çocuklardan bilerek veri toplamaz; zaten hiç kimseden veri toplamaz.
 
 ## İletişim
 
-Sorular ve öneriler için: https://github.com/DenizGoksu/damper/issues
+Sorular ve öneriler için: [muratdenizdemir.dev@gmail.com](mailto:muratdenizdemir.dev@gmail.com) · [GitHub Issues](https://github.com/DenizGoksu/damper/issues)

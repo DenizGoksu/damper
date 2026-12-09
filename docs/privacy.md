@@ -29,4 +29,4 @@ If a feature that sends data over the internet (such as reporting a message to t
 
 ## Contact
 
-Questions and suggestions: https://github.com/DenizGoksu/damper/issues
+Questions and suggestions: [muratdenizdemir.dev@gmail.com](mailto:muratdenizdemir.dev@gmail.com) · [GitHub Issues](https://github.com/DenizGoksu/damper/issues)
