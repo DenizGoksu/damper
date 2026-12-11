@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "threshold": 10,
 
   "terms": [
@@ -58,6 +58,8 @@
     { "text": "oynamaya başla", "weight": 5 },
     { "text": "kripto yatırım", "weight": 6 },
     { "text": "yatırıma özel", "weight": 5 },
+    { "text": "bedava oyun hak", "weight": 5 },
+    { "text": "ücretsiz oyun hak", "weight": 4 },
     { "text": "yüksek oran", "weight": 5 },
     { "text": "güncel giriş", "weight": 8 },
     { "text": "giriş adres", "weight": 6 },
@@ -234,6 +236,17 @@
       "regex": "\\b(7{3,4}|1{4}) tl\\b",
       "weight": 4
     },
+    {
+      "name": "…bet ile biten site adı, ek almış (aresbetten)",
+      "regex": "\\b(?!\\w*(sohbet|muhabbet|mahabbet|gurbet|ragbet|akibet|nobet|rekabet|isabet|musibet|garabet|icabet|alfabet|diyabet|elizabet|kaybet|munasebet|rutubet|hitabet|kitabet|cenabet|mehabet|nekbet|ukubet))[a-z]{3,}bet(ten|den|te|de|teki|deki|e|i|in|le|li)\\b",
+      "weight": 5
+    },
+    {
+      "name": "kısa linkin devamında bahis kelimesi (t.ly/aresgiris)",
+      "regex": "\\b(t ly|tly ac|bit ly|cutt ly|tinyurl com|rebrand ly|is gd|v gd|shorturl at|rb gy|ow ly|s id|tr link|t me) \\w*(giris|bahis|casino|slot|spin|bet)\\b",
+      "weight": 5
+    },
+    { "name": "linke tıkla, ödülünü al", "regex": "\\b(linke|linkten|tikla)( \\w+){0,4} odulunu\\b", "weight": 3, "category": "dolandiricilik" },
     { "name": "adres eksik/hatalı", "regex": "\\badres\\w* (bilgi\\w* )?(eksik|hatal|yetersiz|gecersiz)", "weight": 5, "category": "dolandiricilik" },
     { "name": "hesap bloke", "regex": "\\bhesap\\w*( \\w+){0,4} (bloke|askiya|kisitla|dondur)", "weight": 5, "category": "dolandiricilik" },
     { "name": "ödenmezse yaptırım", "regex": "\\b(odeme yapilmaz|odenmez|odemezseniz)", "weight": 4, "category": "dolandiricilik" },
@@ -278,7 +291,8 @@
     "minLength": 6,
     "exceptions": [
       "sohbet", "muhabbet", "mahabbet", "gurbet", "ragbet", "akibet", "nobet", "rekabet",
-      "isabet", "musibet", "garabet", "icabet", "alfabet", "diyabet", "elizabet"
+      "isabet", "musibet", "garabet", "icabet", "alfabet", "diyabet", "elizabet",
+      "kaybet", "munasebet", "rutubet", "hitabet", "kitabet", "cenabet", "mehabet", "nekbet", "ukubet"
     ]
   },
 

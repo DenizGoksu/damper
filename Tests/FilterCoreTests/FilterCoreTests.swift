@@ -324,3 +324,30 @@ let turOrnekleri: [(String, MessageKind)] = [
     store.attackModeUntil = nil
     #expect(!store.isAttackModeActive(at: now))
 }
+
+// MARK: Ek almış site adı, kısa linkin devamı (gerçek mesaj, 2026-12-11)
+
+@Test func ekAlmisSiteAdi() throws {
+    let f = try SpamFilter()
+    func ek(_ m: String) -> Bool { f.evaluate(m).reasons.contains { $0.contains("ek almış") } }
+    for w in ["Aresbetten", "Aresbette", "Xyzbete", "Zirvebetin", "ARESBET'TEN"] {
+        let v = f.evaluate("\(w) bedava oyun hakkı kazandın, linke tıkla ödülünü al: t.ly/x7")
+        #expect(v.isSpam && v.category == "bahis", "\(w): \(v.reasons)")
+    }
+    for w in ["sohbetten", "rekabette", "nöbete", "gurbetten", "münasebetiyle", "münasebeti", "kaybetti", "kaybetme",
+              "elbette", "diyabetli", "isabetli", "Tibet'te", "tabletten", "hitabetin", "rutubetli", "alfabetik", "Elizabete", "betonu"] {
+        #expect(!ek(w), "\(w)")
+        #expect(f.evaluate(w).score <= 0, "\(w): \(f.evaluate(w).reasons)")
+    }
+}
+
+@Test func kisaLinkinDevami() throws {
+    let f = try SpamFilter()
+    func devam(_ m: String) -> Bool { f.evaluate(m).reasons.contains { $0.contains("kısa linkin") } }
+    #expect(devam("https://t.ly/aresgiris") && devam("bit.ly/zeusbet") && devam("cutt. ly/xyzslot"))
+    #expect(!devam("bit.ly/3kQ9xYz") && !devam("bit.ly/girisim-fonu") && !devam("bit.ly/anket"))
+    // "bet" geçmeyen bir site adı da yakalanır
+    #expect(f.evaluate("Zirvekraldan bedava oyun hakki kazandin, hemen linke tikla ve odulunu al. t.ly/zirvegiris").isSpam)
+    // Yalnızca kısa giriş linki tek başına engellenmez
+    #expect(!f.evaluate("Öğrenci portalı: bit.ly/ogrencigiris").isSpam)
+}
